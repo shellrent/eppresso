@@ -6,7 +6,7 @@
 composer require shellrent/eppresso
 ```
 
-Requirements: PHP 8.3+, `ext-dom`, `ext-libxml` and Guzzle 7.1+ (installed by Composer).
+Requirements: PHP 8.3+, `ext-dom`, `ext-libxml` and Guzzle 7.19.1+ (installed by Composer).
 
 ## Choosing a client
 

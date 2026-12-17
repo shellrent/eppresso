@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-17
+
+First public release, on GitHub and Packagist.
+
 ### Added
 
 - Generic client for ICANN gTLDs. Extensions on the generic domain, contact and host
@@ -277,6 +281,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- `guzzlehttp/guzzle` is required at `^7.19.1` instead of `^7.1`: every earlier 7.x version has
+  published security advisories, and Composer refuses to install them. `guzzlehttp/psr7`
+  (`^2.13.8`), which `HttpTransport` uses directly, is now an explicit requirement.
 - RFC conformance of the generic model, breaking: `ContactType::Registrant` is removed
   (RFC 5731 has no registrant contact type); `DomainCreateData::$registrant` is optional, and the
   Registro.it, EURid and .it.com DTOs require it (`requireRegistrant()`); the clTRID of a command
@@ -550,3 +557,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - `EuridContactType` enum: `billing`, `tech`, `registrant`, `onsite`, `reseller`
   - `EuridClient` with typed wrappers: `domainInfo()`, `contactInfo()`, `contactCreate()`, `contactUpdate()`, `domainCreate()`, `domainUpdate()`, `pollEurid()`
   - `EuridDomainInfoResponse`, `EuridContactInfoResponse`, `EuridPollResponse` typed response objects
+
+[Unreleased]: https://github.com/shellrent/eppresso/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/shellrent/eppresso/releases/tag/v1.0.0

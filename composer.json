@@ -36,7 +36,8 @@
         "ext-dom": "*",
         "ext-libxml": "*",
         "ext-openssl": "*",
-        "guzzlehttp/guzzle": "^7.1",
+        "guzzlehttp/guzzle": "^7.19.1",
+        "guzzlehttp/psr7": "^2.13.8",
         "psr/log": "^3.0"
     },
     "require-dev": {

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <command>
+    <create>
+      <contact:create xmlns:contact="urn:ietf:params:xml:ns:contact-1.0">
+        <contact:id>sh8013</contact:id>
+        <contact:postalInfo type="int">
+          <contact:name>John Doe</contact:name>
+          <contact:org>Example Inc.</contact:org>
+          <contact:addr>
+            <contact:street>123 Example Dr.</contact:street>
+            <contact:city>Dulles</contact:city>
+            <contact:sp>VA</contact:sp>
+            <contact:pc>20166-6503</contact:pc>
+            <contact:cc>US</contact:cc>
+          </contact:addr>
+        </contact:postalInfo>
+        <contact:postalInfo type="loc">
+          <contact:name>Mario Rossi</contact:name>
+          <contact:org>Esempio S.r.l.</contact:org>
+          <contact:addr>
+            <contact:street>Via Roma 1</contact:street>
+            <contact:city>Roma</contact:city>
+            <contact:pc>00100</contact:pc>
+            <contact:cc>IT</contact:cc>
+          </contact:addr>
+        </contact:postalInfo>
+        <contact:email>jdoe@example.com</contact:email>
+        <contact:authInfo>
+          <contact:pw>2fooBAR</contact:pw>
+        </contact:authInfo>
+      </contact:create>
+    </create>
+    <clTRID>ABC-12345</clTRID>
+  </command>
+</epp>

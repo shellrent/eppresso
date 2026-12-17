@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 18, page 38. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <command>
+        <update>
+            <domain:update xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+                <domain:name>test-domain-restore.it.com</domain:name>
+                <domain:add/>
+                <domain:rem/>
+                <domain:chg/>
+            </domain:update>
+        </update>
+        <extension>
+            <rgp:update xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0">
+                <rgp:restore op="request"/>
+            </rgp:update>
+            <fee:update xmlns:fee="urn:ietf:params:xml:ns:epp:fee-1.0">
+                <fee:currency>USD</fee:currency>
+                <fee:fee>10.00</fee:fee>
+            </fee:update>
+        </extension>
+        <clTRID>TEST-1724334151</clTRID>
+    </command>
+</epp>

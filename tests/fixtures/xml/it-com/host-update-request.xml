@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 11, page 22. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <command>
+        <update>
+            <host:update xmlns:host="urn:ietf:params:xml:ns:host-1.0">
+                <host:name>ns1.example.it.com</host:name>
+                <host:add>
+                    <host:addr ip="v4">192.0.2.11</host:addr>
+                    <host:status s="clientDeleteProhibited"/>
+                </host:add>
+                <host:rem>
+                    <host:addr ip="v4">192.0.2.10</host:addr>
+                </host:rem>
+            </host:update>
+        </update>
+        <clTRID>IT.COM-host-update-1764000000004</clTRID>
+    </command>
+</epp>

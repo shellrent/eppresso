@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: RFC 8807 (Login Security Extension for EPP), section 4.1, third login response example (every event type); the "C:"/"S:" prefixes are removed. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1000">
+      <msg>Command completed successfully</msg>
+    </result>
+    <extension>
+      <loginSec:loginSecData
+        xmlns:loginSec=
+          "urn:ietf:params:xml:ns:epp:loginSec-1.0">
+        <loginSec:event
+          type="password"
+          level="warning"
+          exDate="2020-04-01T22:00:00.0Z"
+          lang="en">
+          Password expiration soon
+        </loginSec:event>
+        <loginSec:event
+          type="certificate"
+          level="warning"
+          exDate="2020-04-02T22:00:00.0Z"/>
+        <loginSec:event
+          type="cipher"
+          level="warning"
+          value="TLS_RSA_WITH_AES_128_CBC_SHA">
+          Non-PFS Cipher negotiated
+        </loginSec:event>
+        <loginSec:event
+          type="tlsProtocol"
+          level="warning"
+          value="TLSv1.0">
+          Insecure TLS protocol negotiated
+        </loginSec:event>
+        <loginSec:event
+          type="stat"
+          name="failedLogins"
+          level="warning"
+          value="100"
+          duration="P1D">
+          Excessive invalid daily logins
+        </loginSec:event>
+        <loginSec:event
+          type="custom"
+          name="myCustomEvent"
+          level="warning">
+          A custom login security event occurred
+        </loginSec:event>
+      </loginSec:loginSecData>
+    </extension>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>54321-XYZ</svTRID>
+    </trID>
+  </response>
+</epp>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 4.3.2, example 5, pages 198-199.
+     Lines broken by the PDF layout have been joined. -->
+<epp xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1301">
+      <msg lang="en">Command completed successfully; ack to dequeue</msg>
+    </result>
+    <msgQ id="84" count="1">
+      <qDate>2013-08-04T18:57:45+02:00</qDate>
+      <msg lang="en">redemptionPeriod is started</msg>
+    </msgQ>
+    <extension>
+      <extdom:chgStatusMsgData>
+        <extdom:name>esempio.it</extdom:name>
+        <extdom:targetStatus>
+          <domain:status lang="en" s="pendingDelete"/>
+          <rgp:rgpStatus lang="en" s="redemptionPeriod"/>
+        </extdom:targetStatus>
+      </extdom:chgStatusMsgData>
+    </extension>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>fbf2aa9a-f195-4fee-a23b-8e4af6a1d7e1</svTRID>
+    </trID>
+  </response>
+</epp>

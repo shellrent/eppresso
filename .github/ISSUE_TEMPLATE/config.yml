@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/shellrent/eppresso/security/advisories/new
+    about: Report vulnerabilities privately, never in a public issue (see SECURITY.md).
+  - name: Documentation
+    url: https://eppresso.shellrent.dev
+    about: Guides for every registry, sessions, logging and error handling.

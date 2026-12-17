@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), domain-info06-resp.xml. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0" xmlns:domain-ext-2.6="http://www.eurid.eu/xml/epp/domain-ext-2.6"
+     xmlns:idn="http://www.eurid.eu/xml/epp/idn-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+    <response>
+        <result code="1000">
+            <msg>Command completed successfully</msg>
+        </result>
+        <resData>
+            <domain:infData>
+                <domain:name>вмкйршаудхыийведйкгг.ею</domain:name>
+                <domain:roid>xn__80adbeadbhzhddejt0e9bxb3cwd_xn__e1a4c-EURID</domain:roid>
+                <domain:status s="ok"/>
+                <domain:registrant>c2319</domain:registrant>
+                <domain:contact type="billing">c2318</domain:contact>
+                <domain:contact type="tech">c2320</domain:contact>
+                <domain:ns>
+                    <domain:hostAttr>
+                        <domain:hostName>a.вмкйршаудхыийведйкгг.ею</domain:hostName>
+                        <domain:hostAddr ip="v4">203.0.113.0</domain:hostAddr>
+                    </domain:hostAttr>
+                    <domain:hostAttr>
+                        <domain:hostName>b.вмкйршаудхыийведйкгг.ею</domain:hostName>
+                        <domain:hostAddr ip="v6">2001:db8:85a3:0:0:8a2e:371:7333</domain:hostAddr>
+                    </domain:hostAttr>
+                </domain:ns>
+                <domain:clID>t000001</domain:clID>
+                <domain:crID>t000001</domain:crID>
+                <domain:crDate>2024-02-28T10:41:39.850Z</domain:crDate>
+                <domain:upID>t000001</domain:upID>
+                <domain:upDate>2024-02-28T10:41:39.850Z</domain:upDate>
+                <domain:exDate>2026-02-28T22:59:59.999Z</domain:exDate>
+            </domain:infData>
+        </resData>
+        <extension>
+            <domain-ext-2.6:infData>
+                <domain-ext-2.6:onHold>false</domain-ext-2.6:onHold>
+                <domain-ext-2.6:reserved>false</domain-ext-2.6:reserved>
+                <domain-ext-2.6:quarantined>false</domain-ext-2.6:quarantined>
+                <domain-ext-2.6:suspended>false</domain-ext-2.6:suspended>
+                <domain-ext-2.6:seized>false</domain-ext-2.6:seized>
+                <domain-ext-2.6:contact type="onsite">c2321</domain-ext-2.6:contact>
+                <domain-ext-2.6:nsgroup>nsgroup-102368176572</domain-ext-2.6:nsgroup>
+                <domain-ext-2.6:nsgroup>nsgroup-102370252892</domain-ext-2.6:nsgroup>
+                <domain-ext-2.6:delayed>false</domain-ext-2.6:delayed>
+                <domain-ext-2.6:maxExtensionPeriod>7</domain-ext-2.6:maxExtensionPeriod>
+                <domain-ext-2.6:registrantCountry>BE</domain-ext-2.6:registrantCountry>
+            </domain-ext-2.6:infData>
+            <idn:mapping>
+                <idn:name>
+                    <idn:ace>a.xn--80adbeadbhzhddejt0e9bxb3cwd.xn--e1a4c</idn:ace>
+                    <idn:unicode>a.вмкйршаудхыийведйкгг.ею</idn:unicode>
+                </idn:name>
+                <idn:name>
+                    <idn:ace>b.xn--80adbeadbhzhddejt0e9bxb3cwd.xn--e1a4c</idn:ace>
+                    <idn:unicode>b.вмкйршаудхыийведйкгг.ею</idn:unicode>
+                </idn:name>
+                <idn:name>
+                    <idn:ace>xn--80adbeadbhzhddejt0e9bxb3cwd.xn--e1a4c</idn:ace>
+                    <idn:unicode>вмкйршаудхыийведйкгг.ею</idn:unicode>
+                </idn:name>
+            </idn:mapping>
+        </extension>
+        <trID>
+            <clTRID>domain-info06</clTRID>
+            <svTRID>ed76aa8d9-99b4-46ab-8157-42d1722b432d</svTRID>
+        </trID>
+    </response>
+</epp>

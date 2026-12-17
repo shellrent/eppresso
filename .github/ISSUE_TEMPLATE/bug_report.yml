@@ -1,0 +1,43 @@
+name: Bug report
+description: Something does not work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove credentials, authInfo values, API keys and personal data of contacts from every
+        log and XML you paste. Report security vulnerabilities privately (see SECURITY.md).
+  - type: dropdown
+    id: registry
+    attributes:
+      label: Registry
+      options:
+        - Registro.it (.it, edu.it)
+        - EURid (.eu)
+        - .it.com
+        - Generic / ICANN gTLD
+        - Not registry-specific
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: eppresso version (or commit), PHP version, and the HTTP client if not Guzzle.
+      placeholder: eppresso 1.0.0, PHP 8.4.2
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: A minimal example, the result you got and the one you expected.
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: exchange
+    attributes:
+      label: EPP exchange
+      description: The request and the response, from a debug log with secrets redacted.
+      render: xml

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Hand-written from the EURid example domain-create04 (Registrar Extranet, Annex D): the example sends hostAddr without the ip attribute, which the client always sets, so the request has its own glue and an on-site contact to show domain-ext:create and secDNS:create together. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <command>
+    <create>
+      <domain:create xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+        <domain:name>somedomain.eu</domain:name>
+        <domain:period unit="y">1</domain:period>
+        <domain:ns>
+          <domain:hostAttr>
+            <domain:hostName>a.somedomain.eu</domain:hostName>
+            <domain:hostAddr ip="v4">192.0.2.4</domain:hostAddr>
+          </domain:hostAttr>
+        </domain:ns>
+        <domain:registrant>c122</domain:registrant>
+        <domain:contact type="billing">c121</domain:contact>
+        <domain:contact type="tech">c123</domain:contact>
+        <domain:authInfo>
+          <domain:pw/>
+        </domain:authInfo>
+      </domain:create>
+    </create>
+    <extension>
+      <domain-ext:create xmlns:domain-ext="http://www.eurid.eu/xml/epp/domain-ext-2.6">
+        <domain-ext:contact type="onsite">c124</domain-ext:contact>
+      </domain-ext:create>
+      <secDNS:create xmlns:secDNS="urn:ietf:params:xml:ns:secDNS-1.1">
+        <secDNS:keyData>
+          <secDNS:flags>257</secDNS:flags>
+          <secDNS:protocol>3</secDNS:protocol>
+          <secDNS:alg>7</secDNS:alg>
+          <secDNS:pubKey>AwEAAaPjgcfoxJ1C5lJu+S39YO8jQI7llpNtbcl9TpUW6y5WwSnRMgX4jVQ9OkD+aoee3QB3AHXLdufvem66fkxgM1c=</secDNS:pubKey>
+        </secDNS:keyData>
+        <secDNS:keyData>
+          <secDNS:flags>256</secDNS:flags>
+          <secDNS:protocol>3</secDNS:protocol>
+          <secDNS:alg>7</secDNS:alg>
+          <secDNS:pubKey>AwEAAb3LKIHxMWmKRYXhi0Rl+x8dwmQbsr46ArbxgpPm1fPIyCgJrxGxNzmHsxDKjP9oU4j9jwXJ2GfVlSSj+TLx3lk=</secDNS:pubKey>
+        </secDNS:keyData>
+      </secDNS:create>
+    </extension>
+  </command>
+</epp>

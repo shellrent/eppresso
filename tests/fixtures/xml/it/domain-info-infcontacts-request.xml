@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 4.2.2.3, page 178. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="urn:ietf:params:xml:ns:epp-1.0 epp-1.0.xsd">
+  <command>
+    <info>
+      <domain:info
+          xmlns:domain="urn:ietf:params:xml:ns:domain-1.0"
+          xsi:schemaLocation="urn:ietf:params:xml:ns:domain-1.0 domain-1.0.xsd">
+        <domain:name hosts="all">esempio.it</domain:name>
+        <domain:authInfo>
+          <domain:pw>22fooBAR</domain:pw>
+        </domain:authInfo>
+      </domain:info>
+    </info>
+    <extension>
+      <extdom:infContacts op="registrant"
+          xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0"
+          xsi:schemaLocation="http://www.nic.it/ITNIC-EPP/extdom-2.0 extdom-2.0.xsd"/>
+    </extension>
+    <clTRID>ABC-12345</clTRID>
+  </command>
+</epp>

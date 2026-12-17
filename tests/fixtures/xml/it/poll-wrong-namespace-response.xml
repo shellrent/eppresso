@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 4.3.2, example 2, pages 191-192.
+     Lines broken by the PDF layout have been joined. -->
+<epp xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1301">
+      <msg lang="en">Command completed successfully; ack to dequeue</msg>
+    </result>
+    <msgQ id="26" count="1">
+      <qDate>2012-04-12T10:00:42.000+02:00</qDate>
+      <msg lang="en">Wrong namespace in Login Request</msg>
+    </msgQ>
+    <extension>
+      <extepp:wrongNamespaceReminder>
+        <extepp:wrongNamespaceInfo>
+          <extepp:wrongNamespace>http://www.nic.it/ITNIC-EPP/extepp-1.0</extepp:wrongNamespace>
+          <extepp:rightNamespace>http://www.nic.it/ITNIC-EPP/extepp-2.0</extepp:rightNamespace>
+        </extepp:wrongNamespaceInfo>
+        <extepp:wrongNamespaceInfo>
+          <extepp:wrongNamespace>http://www.nic.it/ITNIC-EPP/extdom-1.0</extepp:wrongNamespace>
+          <extepp:rightNamespace>http://www.nic.it/ITNIC-EPP/extdom-2.0</extepp:rightNamespace>
+        </extepp:wrongNamespaceInfo>
+      </extepp:wrongNamespaceReminder>
+    </extension>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>358813aa-c12d-4871-8a8b-0410f7dba4b0</svTRID>
+    </trID>
+  </response>
+</epp>

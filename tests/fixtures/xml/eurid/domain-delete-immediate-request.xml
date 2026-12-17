@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), domain-delete02-cmd.xml. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <command>
+        <delete>
+            <domain:delete xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+                <domain:name>somedomain.eu</domain:name>
+            </domain:delete>
+        </delete>
+        <clTRID>Example of Delete domain with an immediate deletion</clTRID>
+    </command>
+</epp>

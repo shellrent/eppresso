@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 4.3.2, example 6, pages 199-200.
+     Lines broken by the PDF layout have been joined. -->
+<epp xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1301">
+      <msg lang="en">Command completed successfully; ack to dequeue</msg>
+    </result>
+    <msgQ id="24" count="1">
+      <qDate>2013-07-21T12:50:57+02:00</qDate>
+      <msg lang="en">Lost delegation</msg>
+    </msgQ>
+    <extension>
+      <extdom:dlgMsgData>
+        <extdom:name>dominio.it</extdom:name>
+        <extdom:ns>ns1.esempio.it</extdom:ns>
+      </extdom:dlgMsgData>
+    </extension>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>aa5b4315-6d24-4c10-8db9-c38732ec8140</svTRID>
+    </trID>
+  </response>
+</epp>

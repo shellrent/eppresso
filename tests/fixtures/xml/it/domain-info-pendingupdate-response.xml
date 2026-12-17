@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-written: domain:info of a domain in pendingUpdate. Built from Registro.it, Linee Guida Tecniche
+     Sincrone v4.0 (2026-11-23), section 4.2.2.2, examples 2 and 4: domain:ns holds the last valid configuration,
+     extdom:nsToValidate the one waiting for the DNS check (section 4.2.2). -->
+<epp xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1000">
+      <msg lang="en">Command completed successfully</msg>
+    </result>
+    <resData>
+      <domain:infData>
+        <domain:name>esempio.it</domain:name>
+        <domain:roid>ITNIC-666</domain:roid>
+        <domain:status s="pendingUpdate" lang="en"/>
+        <domain:status s="clientTransferProhibited" lang="en"/>
+        <domain:registrant>REG001</domain:registrant>
+        <domain:ns>
+          <domain:hostAttr>
+            <domain:hostName>ns1.esempio.it</domain:hostName>
+            <domain:hostAddr ip="v4">192.0.2.1</domain:hostAddr>
+          </domain:hostAttr>
+          <domain:hostAttr>
+            <domain:hostName>ns2.esempio.it</domain:hostName>
+            <domain:hostAddr ip="v4">192.0.2.2</domain:hostAddr>
+          </domain:hostAttr>
+        </domain:ns>
+        <domain:clID>DEMO-REGISTRAR</domain:clID>
+        <domain:crID>DEMO-REGISTRAR</domain:crID>
+        <domain:crDate>2013-02-21T15:18:12+01:00</domain:crDate>
+        <domain:upID>DEMO-REGISTRAR</domain:upID>
+        <domain:upDate>2014-02-22T00:00:08+01:00</domain:upDate>
+        <domain:exDate>2015-02-21T23:59:59+01:00</domain:exDate>
+      </domain:infData>
+    </resData>
+    <extension>
+      <extdom:infNsToValidateData>
+        <extdom:nsToValidate>
+          <domain:hostAttr>
+            <domain:hostName>dns.dominio.net</domain:hostName>
+          </domain:hostAttr>
+          <domain:hostAttr>
+            <domain:hostName>ns3.esempio.it</domain:hostName>
+            <domain:hostAddr ip="v4">192.0.2.3</domain:hostAddr>
+            <domain:hostAddr ip="v6">2001:db8::3</domain:hostAddr>
+          </domain:hostAttr>
+        </extdom:nsToValidate>
+      </extdom:infNsToValidateData>
+    </extension>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>9d41c3a8-27e6-4b5f-8c0d-e1f6a2b4c957</svTRID>
+    </trID>
+  </response>
+</epp>

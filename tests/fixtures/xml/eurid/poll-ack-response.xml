@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), poll02-ack-resp.xml. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <response>
+        <result code="1000">
+            <msg>Command completed successfully</msg>
+        </result>
+        <msgQ count="1" id="915cef35-cd28-4ae2-a5a0-796cc0bf131f"/>
+        <trID>
+            <clTRID>poll02-ack</clTRID>
+            <svTRID>e110dca19-27bc-480c-8d1e-d2b0bd697828</svTRID>
+        </trID>
+    </response>
+</epp>

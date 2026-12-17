@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), domain-transfer05-resp.xml. The XML declaration was added. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0" xmlns:domain-ext-2.6="http://www.eurid.eu/xml/epp/domain-ext-2.6"
+     xmlns:idn="http://www.eurid.eu/xml/epp/idn-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+    <response>
+        <result code="1000">
+            <msg>Command completed successfully</msg>
+        </result>
+        <resData>
+            <domain:trnData>
+                <domain:name>вмкйршаудхыийведйкгг.ею</domain:name>
+                <domain:trStatus>pending</domain:trStatus>
+                <domain:reID>t000002</domain:reID>
+                <domain:reDate>2024-02-28T10:44:37.128Z</domain:reDate>
+                <domain:acID>eurid.eu</domain:acID>
+                <domain:acDate>2024-03-05T10:44:37.128Z</domain:acDate>
+                <domain:exDate>2026-02-28T22:59:59.999Z</domain:exDate>
+            </domain:trnData>
+        </resData>
+        <extension>
+            <domain-ext-2.6:trnData>
+                <domain-ext-2.6:onHold>false</domain-ext-2.6:onHold>
+                <domain-ext-2.6:reserved>false</domain-ext-2.6:reserved>
+                <domain-ext-2.6:quarantined>false</domain-ext-2.6:quarantined>
+                <domain-ext-2.6:suspended>false</domain-ext-2.6:suspended>
+                <domain-ext-2.6:scheduledSuspensionDate>2024-05-15T10:57:13.937Z
+                </domain-ext-2.6:scheduledSuspensionDate>
+                <domain-ext-2.6:registrant>c2424</domain-ext-2.6:registrant>
+                <domain-ext-2.6:contact type="billing">c2423</domain-ext-2.6:contact>
+                <domain-ext-2.6:contact type="tech">c2425</domain-ext-2.6:contact>
+                <domain-ext-2.6:delayed>false</domain-ext-2.6:delayed>
+                <domain-ext-2.6:reason>RANDOM CHECK</domain-ext-2.6:reason>
+                <domain-ext-2.6:registrantCountry>BE</domain-ext-2.6:registrantCountry>
+                <domain-ext-2.6:registrarReference>registrar-reference</domain-ext-2.6:registrarReference>
+            </domain-ext-2.6:trnData>
+            <idn:mapping>
+                <idn:name>
+                    <idn:ace>xn--80adbeadbhzhddejt0e9bxb3cwd.xn--e1a4c</idn:ace>
+                    <idn:unicode>вмкйршаудхыийведйкгг.ею</idn:unicode>
+                </idn:name>
+            </idn:mapping>
+        </extension>
+        <trID>
+            <clTRID>domain-transfer05</clTRID>
+            <svTRID>e6a59aab3-dbcd-46fb-9fdd-47f5a17c5684</svTRID>
+        </trID>
+    </response>
+</epp>

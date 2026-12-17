@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 5.9, example 1, pages 216-217.
+     Lines broken by the PDF layout have been joined. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns:secDNS="urn:ietf:params:xml:ns:secDNS-1.1" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extsecDNS="http://www.nic.it/ITNIC-EPP/extsecDNS-1.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0">
+  <response>
+    <result code="1000">
+      <msg lang="en">Command completed successfully</msg>
+    </result>
+    <resData>
+      <domain:infData>
+        <domain:name>esempio.it</domain:name>
+        <domain:roid>ITNIC-306194</domain:roid>
+        <domain:status s="inactive" lang="en"/>
+        <domain:registrant>MM001</domain:registrant>
+        <domain:clID>DEMO-REG</domain:clID>
+        <domain:crID>DEMO-REG</domain:crID>
+        <domain:crDate>2016-06-29T08:26:44.000+02:00</domain:crDate>
+        <domain:exDate>2017-06-29T23:59:59.000+02:00</domain:exDate>
+        <domain:authInfo>
+          <domain:pw>22fooBAR</domain:pw>
+        </domain:authInfo>
+      </domain:infData>
+    </resData>
+    <extension>
+      <extdom:infData>
+        <extdom:ownStatus s="dnsHold" lang="en"/>
+      </extdom:infData>
+      <extdom:infNsToValidateData>
+        <extdom:nsToValidate>
+          <domain:hostAttr>
+            <domain:hostName>m.dns.it</domain:hostName>
+          </domain:hostAttr>
+          <domain:hostAttr>
+            <domain:hostName>j.dns.it</domain:hostName>
+          </domain:hostAttr>
+        </extdom:nsToValidate>
+      </extdom:infNsToValidateData>
+      <extsecDNS:infDsOrKeyToValidateData>
+        <extsecDNS:dsOrKeysToValidate>
+          <secDNS:dsData>
+            <secDNS:keyTag>12345</secDNS:keyTag>
+            <secDNS:alg>3</secDNS:alg>
+            <secDNS:digestType>1</secDNS:digestType>
+            <secDNS:digest>4347d0f8ba661234a8eadc005e2e1d1b646c9682</secDNS:digest>
+          </secDNS:dsData>
+        </extsecDNS:dsOrKeysToValidate>
+      </extsecDNS:infDsOrKeyToValidateData>
+    </extension>
+    <trID>
+      <svTRID>9141b61b-5272-4d63-90b1-7cb2348f5b40</svTRID>
+    </trID>
+  </response>
+</epp>

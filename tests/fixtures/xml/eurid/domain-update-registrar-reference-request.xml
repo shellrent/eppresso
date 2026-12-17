@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Hand-written: the EURid Registration Guidelines Part 2 (June 2026) describe domain:update in tables (section 6.5.3); the element order follows domain-ext-2.6.xsd. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <command>
+    <update>
+      <domain:update xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+        <domain:name>example.eu</domain:name>
+      </domain:update>
+    </update>
+    <extension>
+      <domain-ext:update xmlns:domain-ext="http://www.eurid.eu/xml/epp/domain-ext-2.6">
+        <domain-ext:add>
+          <domain-ext:contact type="onsite">c321</domain-ext:contact>
+          <domain-ext:contact type="reseller">c654</domain-ext:contact>
+          <domain-ext:nsgroup>nsg-3</domain-ext:nsgroup>
+        </domain-ext:add>
+        <domain-ext:rem>
+          <domain-ext:contact type="onsite">c322</domain-ext:contact>
+          <domain-ext:nsgroup>nsg-1</domain-ext:nsgroup>
+          <domain-ext:keygroup>kg-1</domain-ext:keygroup>
+        </domain-ext:rem>
+        <domain-ext:chg>
+          <domain-ext:registrarReference>order-2027</domain-ext:registrarReference>
+        </domain-ext:chg>
+      </domain-ext:update>
+    </extension>
+  </command>
+</epp>

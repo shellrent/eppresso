@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), poll03-req-resp.xml. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0" xmlns:poll-1.2="http://www.eurid.eu/xml/epp/poll-1.2">
+    <response>
+        <result code="1301">
+            <msg>Command completed successfully; ack to dequeue</msg>
+        </result>
+        <msgQ count="1" id="dc6dedf8-d86b-4b07-bddf-0d598c12901d">
+            <qDate>2023-03-02T10:46:37.465Z</qDate>
+            <msg>Domain name quarantined: abcabc-104794290386.eu</msg>
+        </msgQ>
+        <resData>
+            <poll-1.2:pollData>
+                <poll-1.2:context>DOMAIN</poll-1.2:context>
+                <poll-1.2:objectType>DOMAIN</poll-1.2:objectType>
+                <poll-1.2:object>abcabc-104794290386.eu</poll-1.2:object>
+                <poll-1.2:objectUnicode>abcabc-104794290386.eu</poll-1.2:objectUnicode>
+                <poll-1.2:action>QUARANTINED</poll-1.2:action>
+                <poll-1.2:code>1700</poll-1.2:code>
+            </poll-1.2:pollData>
+        </resData>
+        <trID>
+            <clTRID>poll03-req</clTRID>
+            <svTRID>e8e84d0e3-2a6c-493c-b7b2-a7d82e99fcef</svTRID>
+        </trID>
+    </response>
+</epp>

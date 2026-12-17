@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), domain-renew01-resp.xml. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+    <response>
+        <result code="1000">
+            <msg>Command completed successfully</msg>
+        </result>
+        <resData>
+            <domain:renData>
+                <domain:name>somedomain.eu</domain:name>
+                <domain:exDate>2029-02-28T22:59:59.999Z</domain:exDate>
+            </domain:renData>
+        </resData>
+        <trID>
+            <clTRID>Extend the term for 5 years, period in years</clTRID>
+            <svTRID>e03d434d5-2ced-4b83-a3fc-e0dc4da6ede9</svTRID>
+        </trID>
+    </response>
+</epp>

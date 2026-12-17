@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), domain-info09-resp.xml. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0" xmlns:authInfo="http://www.eurid.eu/xml/epp/authInfo-1.1"
+     xmlns:domain-ext-2.6="http://www.eurid.eu/xml/epp/domain-ext-2.6" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0"
+     xmlns:secDNS="urn:ietf:params:xml:ns:secDNS-1.1">
+    <response>
+        <result code="1000">
+            <msg>Command completed successfully</msg>
+        </result>
+        <resData>
+            <domain:infData>
+                <domain:name>somedomain.eu</domain:name>
+                <domain:roid>somedomain_eu-EURID</domain:roid>
+                <domain:status s="ok"/>
+                <domain:registrant>c2334</domain:registrant>
+                <domain:contact type="billing">c2333</domain:contact>
+                <domain:contact type="tech">c2335</domain:contact>
+                <domain:ns>
+                    <domain:hostAttr>
+                        <domain:hostName>a.somedomain.eu</domain:hostName>
+                        <domain:hostAddr ip="v4">1.2.3.4</domain:hostAddr>
+                    </domain:hostAttr>
+                </domain:ns>
+                <domain:clID>t000001</domain:clID>
+                <domain:crID>t000001</domain:crID>
+                <domain:crDate>2024-02-28T10:42:10.161Z</domain:crDate>
+                <domain:upID>t000001</domain:upID>
+                <domain:upDate>2024-02-28T10:42:10.161Z</domain:upDate>
+                <domain:exDate>2025-02-28T22:59:59.999Z</domain:exDate>
+                <domain:authInfo>
+                    <domain:pw>XXXX-3Y5P-ZNUZ-GMCF</domain:pw>
+                </domain:authInfo>
+            </domain:infData>
+        </resData>
+        <extension>
+            <domain-ext-2.6:infData>
+                <domain-ext-2.6:onHold>false</domain-ext-2.6:onHold>
+                <domain-ext-2.6:reserved>false</domain-ext-2.6:reserved>
+                <domain-ext-2.6:quarantined>false</domain-ext-2.6:quarantined>
+                <domain-ext-2.6:suspended>false</domain-ext-2.6:suspended>
+                <domain-ext-2.6:seized>false</domain-ext-2.6:seized>
+                <domain-ext-2.6:delayed>false</domain-ext-2.6:delayed>
+                <domain-ext-2.6:maxExtensionPeriod>9</domain-ext-2.6:maxExtensionPeriod>
+                <domain-ext-2.6:registrantCountry>BE</domain-ext-2.6:registrantCountry>
+            </domain-ext-2.6:infData>
+            <secDNS:infData>
+                <secDNS:keyData>
+                    <secDNS:flags>256</secDNS:flags>
+                    <secDNS:protocol>3</secDNS:protocol>
+                    <secDNS:alg>7</secDNS:alg>
+                    <secDNS:pubKey>
+                        AwEAAb3LKIHxMWmKRYXhi0Rl+x8dwmQbsr46ArbxgpPm1fPIyCgJrxGxNzmHsxDKjP9oU4j9jwXJ2GfVlSSj+TLx3lk=
+                    </secDNS:pubKey>
+                </secDNS:keyData>
+                <secDNS:keyData>
+                    <secDNS:flags>257</secDNS:flags>
+                    <secDNS:protocol>3</secDNS:protocol>
+                    <secDNS:alg>7</secDNS:alg>
+                    <secDNS:pubKey>
+                        AwEAAaPjgcfoxJ1C5lJu+S39YO8jQI7llpNtbcl9TpUW6y5WwSnRMgX4jVQ9OkD+aoee3QB3AHXLdufvem66fkxgM1c=
+                    </secDNS:pubKey>
+                </secDNS:keyData>
+            </secDNS:infData>
+            <authInfo:infData>
+                <authInfo:validUntil>2024-04-09T09:42:10.413Z</authInfo:validUntil>
+            </authInfo:infData>
+        </extension>
+        <trID>
+            <clTRID>domain-info09</clTRID>
+            <svTRID>ea1aec18e-dc65-4a8d-99c8-a3db92d25586</svTRID>
+        </trID>
+    </response>
+</epp>

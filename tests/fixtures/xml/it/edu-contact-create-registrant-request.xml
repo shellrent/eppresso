@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Hand-written: the contact follows the rules of the Linee Guida Tecniche Sincrone v4.0, section 3.1.1.1
+     (org equal to name, no fax, empty authInfo); extcon:registrant is the example of the edu.it
+     addendum v1.0 (2018-08-01), section 2, page 1. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="urn:ietf:params:xml:ns:epp-1.0 epp-1.0.xsd">
+  <command>
+    <create>
+      <contact:create xmlns:contact="urn:ietf:params:xml:ns:contact-1.0">
+        <contact:id>ITC-EDU-001</contact:id>
+        <contact:postalInfo type="loc">
+          <contact:name>Istituto Comprensivo Esempio</contact:name>
+          <contact:org>Istituto Comprensivo Esempio</contact:org>
+          <contact:addr>
+            <contact:street>Via Scuola 10</contact:street>
+            <contact:city>Roma</contact:city>
+            <contact:sp>RM</contact:sp>
+            <contact:pc>00100</contact:pc>
+            <contact:cc>IT</contact:cc>
+          </contact:addr>
+        </contact:postalInfo>
+        <contact:voice>+39.0612345679</contact:voice>
+        <contact:email>scuola@esempio.edu.it</contact:email>
+        <contact:authInfo>
+          <contact:pw></contact:pw>
+        </contact:authInfo>
+      </contact:create>
+    </create>
+    <extension>
+      <extcon:create xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0">
+        <extcon:consentForPublishing>true</extcon:consentForPublishing>
+        <extcon:registrant>
+          <extcon:nationalityCode>IT</extcon:nationalityCode>
+          <extcon:entityType>5</extcon:entityType>
+          <extcon:regCode>80231570583</extcon:regCode>
+          <extcon:schoolCode>RMIC8BK005</extcon:schoolCode>
+        </extcon:registrant>
+      </extcon:create>
+    </extension>
+    <clTRID>it-edu-contact-create-req-001</clTRID>
+  </command>
+</epp>

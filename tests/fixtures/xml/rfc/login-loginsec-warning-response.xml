@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: RFC 8807 (Login Security Extension for EPP), section 4.1, first login response example (password expiring in a week); the "C:"/"S:" prefixes are removed. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1000">
+      <msg>Command completed successfully</msg>
+    </result>
+    <extension>
+      <loginSec:loginSecData
+        xmlns:loginSec=
+          "urn:ietf:params:xml:ns:epp:loginSec-1.0">
+        <loginSec:event
+          type="password"
+          level="warning"
+          exDate="2020-04-01T22:00:00.0Z"
+          lang="en">
+          Password expiring in a week
+        </loginSec:event>
+      </loginSec:loginSecData>
+    </extension>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>54321-XYZ</svTRID>
+    </trID>
+  </response>
+</epp>

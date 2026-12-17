@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 3.5.2, pages 89-90. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="urn:ietf:params:xml:ns:epp-1.0 epp-1.0.xsd">
+  <command>
+    <transfer op="request">
+      <domain:transfer
+          xmlns:domain="urn:ietf:params:xml:ns:domain-1.0"
+          xsi:schemaLocation="urn:ietf:params:xml:ns:domain-1.0 domain-1.0.xsd">
+        <domain:name>esempio.it</domain:name>
+        <domain:authInfo>
+          <domain:pw>22fooBAR</domain:pw>
+        </domain:authInfo>
+      </domain:transfer>
+    </transfer>
+    <extension>
+      <extdom:trade
+          xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0"
+          xsi:schemaLocation="http://www.nic.it/ITNIC-EPP/extdom-2.0 extdom-2.0.xsd">
+        <extdom:transferTrade>
+          <extdom:newRegistrant>ml001</extdom:newRegistrant>
+          <extdom:newAuthInfo>
+            <extdom:pw>NEW2fooBAR</extdom:pw>
+          </extdom:newAuthInfo>
+        </extdom:transferTrade>
+      </extdom:trade>
+    </extension>
+    <clTRID>ABC-12345</clTRID>
+  </command>
+</epp>

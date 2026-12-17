@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!-- Source: RFC 8748 (Registry Fee Extension for EPP), §5.2.4, transfer command example; the "C:"/"S:" prefixes are removed. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <command>
+    <transfer op="request">
+      <domain:transfer
+        xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+        <domain:name>example.com</domain:name>
+        <domain:period unit="y">1</domain:period>
+        <domain:authInfo>
+          <domain:pw roid="JD1234-REP">2fooBAR</domain:pw>
+        </domain:authInfo>
+      </domain:transfer>
+    </transfer>
+    <extension>
+     <fee:transfer xmlns:fee="urn:ietf:params:xml:ns:epp:fee-1.0">
+       <fee:currency>USD</fee:currency>
+       <fee:fee>5.00</fee:fee>
+     </fee:transfer>
+    </extension>
+    <clTRID>ABC-12345</clTRID>
+  </command>
+</epp>

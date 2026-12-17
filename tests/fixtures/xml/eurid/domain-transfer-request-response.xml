@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Hand-written from Registration Guidelines Part 2 (June 2026), section 6.7.5, table 66,
+     page 108: the response to a transfer op=request has no resData (result 1000 or 1001). -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1000">
+      <msg>Command completed successfully</msg>
+    </result>
+    <trID>
+      <clTRID>transfer-eu-001</clTRID>
+      <svTRID>eurid-488059</svTRID>
+    </trID>
+  </response>
+</epp>

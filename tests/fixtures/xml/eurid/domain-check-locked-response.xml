@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), domain-check02-resp.xml. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0" xmlns:domain-ext-2.6="http://www.eurid.eu/xml/epp/domain-ext-2.6"
+     xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+    <response>
+        <result code="1000">
+            <msg>Command completed successfully</msg>
+        </result>
+        <resData>
+            <domain:chkData>
+                <domain:cd>
+                    <domain:name avail="false">europa.eu</domain:name>
+                    <domain:reason lang="en">registered</domain:reason>
+                </domain:cd>
+            </domain:chkData>
+        </resData>
+        <extension>
+            <domain-ext-2.6:chkData>
+                <domain-ext-2.6:domain>
+                    <domain-ext-2.6:name>europa.eu</domain-ext-2.6:name>
+                    <domain-ext-2.6:status s="serverTransferProhibited"/>
+                </domain-ext-2.6:domain>
+            </domain-ext-2.6:chkData>
+        </extension>
+        <trID>
+            <clTRID>domain-check02</clTRID>
+            <svTRID>eb81d22dc-15b3-4bd4-8af9-b941daab000d</svTRID>
+        </trID>
+    </response>
+</epp>

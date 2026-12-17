@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 15, page 32. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1000">
+      <msg>Command completed successfully</msg>
+    </result>
+    <resData>
+      <domain:creData xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+        <domain:name>test-epp2.it.com</domain:name>
+        <domain:crDate>2022-06-29T12:22:53.528469Z</domain:crDate>
+        <domain:exDate>2023-06-30T00:00:00Z</domain:exDate>
+      </domain:creData>
+    </resData>
+    <extension>
+      <fee:creData xmlns:fee="urn:ietf:params:xml:ns:epp:fee-1.0">
+        <fee:currency>USD</fee:currency>
+        <fee:fee>500.0</fee:fee>
+        <fee:balance>-500.0</fee:balance>
+        <fee:creditLimit>1000.0</fee:creditLimit>
+      </fee:creData>
+    </extension>
+    <trID>
+      <clTRID>IT.COM-domain-create-1656505373493</clTRID>
+      <svTRID/>
+    </trID>
+  </response>
+</epp>

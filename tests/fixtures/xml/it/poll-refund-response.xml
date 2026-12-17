@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-written: refund message built from the extdom:delayedDebitAndRefundMsgData type of
+     extdom-2.0.xsd and the message text of section 6.7.4 of the Linee Guida Tecniche Sincrone v4.0 (2026-11-23). -->
+<epp xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1301">
+      <msg lang="en">Command completed successfully; ack to dequeue</msg>
+    </result>
+    <msgQ id="401802" count="2">
+      <qDate>2026-11-30T09:05:00+01:00</qDate>
+      <msg lang="en">Refund renew for deleting domain in autoRenewPeriod</msg>
+    </msgQ>
+    <extension>
+      <extdom:delayedDebitAndRefundMsgData>
+        <extdom:name>esempio.it</extdom:name>
+        <extdom:amount>4.00</extdom:amount>
+      </extdom:delayedDebitAndRefundMsgData>
+    </extension>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>7a1f4c93-2b8e-4d60-9e57-0c3b6d2f8e14</svTRID>
+    </trID>
+  </response>
+</epp>

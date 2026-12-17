@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 4.2.2.4, example 1, pages 178-179. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0"
+     xmlns:domain="urn:ietf:params:xml:ns:domain-1.0"
+     xmlns:contact="urn:ietf:params:xml:ns:contact-1.0"
+     xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0"
+     xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0"
+     xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0"
+     xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0">
+  <response>
+    <result code="1000">
+      <msg lang="en">Command completed successfully</msg>
+    </result>
+    <resData>
+      <domain:infData>
+        <domain:name>esempio.it</domain:name>
+        <domain:roid>ITNIC-162761</domain:roid>
+        <domain:status lang="en" s="ok"/>
+        <domain:registrant>MR0001</domain:registrant>
+        <domain:ns>
+          <domain:hostAttr>
+            <domain:hostName>ns1.esempio.it</domain:hostName>
+            <domain:hostAddr ip="v4">193.205.245.6</domain:hostAddr>
+          </domain:hostAttr>
+          <domain:hostAttr>
+            <domain:hostName>ns2.esempio.it</domain:hostName>
+            <domain:hostAddr ip="v4">193.205.245.7</domain:hostAddr>
+          </domain:hostAttr>
+        </domain:ns>
+        <domain:host>ns1.esempio.it</domain:host>
+        <domain:host>ns2.esempio.it</domain:host>
+        <domain:clID>DEMO-REG</domain:clID>
+        <domain:crID>DEMO-REG</domain:crID>
+        <domain:crDate>2013-01-24T16:41:53.000+01:00</domain:crDate>
+        <domain:exDate>2014-01-24T16:41:53.000+01:00</domain:exDate>
+        <domain:authInfo>
+          <domain:pw>22fooBAR</domain:pw>
+        </domain:authInfo>
+      </domain:infData>
+    </resData>
+    <extension>
+      <extdom:infContactsData>
+        <extdom:registrant>
+          <extdom:infContact>
+            <contact:id>MR0001</contact:id>
+            <contact:roid>ITNIC-326982</contact:roid>
+            <contact:status lang="en" s="ok"/>
+            <contact:status lang="en" s="linked"/>
+            <contact:postalInfo type="loc">
+              <contact:name>Mario Rossi</contact:name>
+              <contact:org>Mario Rossi</contact:org>
+              <contact:addr>
+                <contact:street>Via Moruzzi, 1</contact:street>
+                <contact:city>Pisa</contact:city>
+                <contact:sp>PI</contact:sp>
+                <contact:pc>56100</contact:pc>
+                <contact:cc>IT</contact:cc>
+              </contact:addr>
+            </contact:postalInfo>
+            <contact:voice x="">+39.050315111</contact:voice>
+            <contact:email>mario.rossi@esempio.it</contact:email>
+            <contact:clID>DEMO-REG</contact:clID>
+            <contact:crID>DEMO-REG</contact:crID>
+            <contact:crDate>2013-01-24T16:41:53.000+01:00</contact:crDate>
+          </extdom:infContact>
+          <extdom:extInfo>
+            <extcon:consentForPublishing>true</extcon:consentForPublishing>
+            <extcon:registrant>
+              <extcon:nationalityCode>IT</extcon:nationalityCode>
+              <extcon:entityType>1</extcon:entityType>
+              <extcon:regCode>RSSMRA64C14G702Q</extcon:regCode>
+            </extcon:registrant>
+          </extdom:extInfo>
+        </extdom:registrant>
+      </extdom:infContactsData>
+    </extension>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>fc205304-74dc-4dbe-89ff-411f12adca0a</svTRID>
+    </trID>
+  </response>
+</epp>

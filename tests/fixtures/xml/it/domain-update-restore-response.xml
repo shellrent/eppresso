@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 3.7.4.3, example 1, page 108.
+     Namespace declarations normalized to EPP, domain and extdom. -->
+<epp xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1000">
+      <msg lang="en">Command completed successfully</msg>
+    </result>
+    <extension>
+      <extdom:chgStatusMsgData>
+        <extdom:name>esempio.it</extdom:name>
+        <extdom:targetStatus>
+          <domain:status lang="en" s="ok"/>
+        </extdom:targetStatus>
+      </extdom:chgStatusMsgData>
+    </extension>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>08ef9111-a1ee-45ea-ac3d-2459f6cd6fec</svTRID>
+    </trID>
+  </response>
+</epp>

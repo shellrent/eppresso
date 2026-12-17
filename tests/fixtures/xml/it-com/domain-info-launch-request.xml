@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 25, "Application information and deletion", page 55. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <command>
+        <info>
+            <domain:info xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+                <domain:name>brand.it.com</domain:name>
+            </domain:info>
+        </info>
+        <extension>
+            <launch:info xmlns:launch="urn:ietf:params:xml:ns:launch-1.0" includeMark="false">
+                <launch:phase>sunrise</launch:phase>
+                <launch:applicationID>3f1c2a9e-7b4d-4c1e-9a55-2d0b8f6e1a77</launch:applicationID>
+            </launch:info>
+        </extension>
+        <clTRID>IT.COM-launch-info-1764000000009</clTRID>
+    </command>
+</epp>

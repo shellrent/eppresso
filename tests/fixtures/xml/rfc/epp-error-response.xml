@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Hand-written, modelled on the result examples of RFC 5730, section 2.6. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="2303">
+      <msg>Object does not exist</msg>
+      <extValue>
+        <value>
+          <domain:name xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">example.com</domain:name>
+        </value>
+        <reason>The domain name example.com does not exist in the registry</reason>
+      </extValue>
+    </result>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>54322-XYZ</svTRID>
+    </trID>
+  </response>
+</epp>

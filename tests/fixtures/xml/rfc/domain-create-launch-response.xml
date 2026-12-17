@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: RFC 8334 (Launch Phase Mapping for EPP), §3.3.5, create response example; the "C:"/"S:" prefixes are removed. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+ <response>
+   <result code="1001">
+     <msg>Command completed successfully; action pending</msg>
+   </result>
+   <resData>
+     <domain:creData
+        xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+      <domain:name>domain.example</domain:name>
+      <domain:crDate>2010-08-10T15:38:26.623854Z</domain:crDate>
+     </domain:creData>
+   </resData>
+   <extension>
+     <launch:creData
+       xmlns:launch="urn:ietf:params:xml:ns:launch-1.0">
+       <launch:phase>sunrise</launch:phase>
+       <launch:applicationID>2393-9323-E08C-03B1
+       </launch:applicationID>
+     </launch:creData>
+   </extension>
+   <trID>
+     <clTRID>ABC-12345</clTRID>
+     <svTRID>54321-XYZ</svTRID>
+   </trID>
+ </response>
+</epp>

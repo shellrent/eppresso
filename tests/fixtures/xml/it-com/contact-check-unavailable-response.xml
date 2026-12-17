@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 7, page 16. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <response>
+        <result code="1000">
+            <msg>Command completed successfully</msg>
+        </result>
+        <resData>
+            <contact:chkData xmlns:contact="urn:ietf:params:xml:ns:contact-1.0">
+                <contact:cd>
+                    <contact:id avail="0">IT.COM-REGISTRANT132</contact:id>
+                    <contact:reason>In use</contact:reason>
+                </contact:cd>
+            </contact:chkData>
+        </resData>
+        <trID>
+            <clTRID>IT.COM-contact-check-165650537333</clTRID>
+            <svTRID/>
+        </trID>
+    </response>
+</epp>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), domain-info03-cmd.xml. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <command>
+        <info>
+            <domain:info xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+                <domain:name>abcabc-100073376798</domain:name>
+                <domain:authInfo>
+                    <domain:pw>XXXX-3DE9-YFMM-K3HR</domain:pw>
+                </domain:authInfo>
+            </domain:info>
+        </info>
+        <clTRID>domain-info03</clTRID>
+    </command>
+</epp>

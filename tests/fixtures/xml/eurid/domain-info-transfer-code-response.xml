@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), domain-info02-resp.xml. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0" xmlns:authInfo="http://www.eurid.eu/xml/epp/authInfo-1.1"
+     xmlns:domain-ext-2.6="http://www.eurid.eu/xml/epp/domain-ext-2.6" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+    <response>
+        <result code="1000">
+            <msg>Command completed successfully</msg>
+        </result>
+        <resData>
+            <domain:infData>
+                <domain:name>somedomain.eu</domain:name>
+                <domain:roid>somedomain_eu-EURID</domain:roid>
+                <domain:status s="ok"/>
+                <domain:registrant>c2298</domain:registrant>
+                <domain:contact type="billing">c2297</domain:contact>
+                <domain:contact type="tech">c2299</domain:contact>
+                <domain:clID>t000001</domain:clID>
+                <domain:crID>t000001</domain:crID>
+                <domain:crDate>2024-02-28T10:40:57.298Z</domain:crDate>
+                <domain:upID>t000001</domain:upID>
+                <domain:upDate>2024-02-28T10:40:57.298Z</domain:upDate>
+                <domain:exDate>2025-02-28T22:59:59.999Z</domain:exDate>
+                <domain:authInfo>
+                    <domain:pw>XXXX-2EL6-HH6A-S65Z</domain:pw>
+                </domain:authInfo>
+            </domain:infData>
+        </resData>
+        <extension>
+            <domain-ext-2.6:infData>
+                <domain-ext-2.6:onHold>false</domain-ext-2.6:onHold>
+                <domain-ext-2.6:reserved>false</domain-ext-2.6:reserved>
+                <domain-ext-2.6:quarantined>false</domain-ext-2.6:quarantined>
+                <domain-ext-2.6:suspended>false</domain-ext-2.6:suspended>
+                <domain-ext-2.6:seized>false</domain-ext-2.6:seized>
+                <domain-ext-2.6:delayed>false</domain-ext-2.6:delayed>
+                <domain-ext-2.6:maxExtensionPeriod>9</domain-ext-2.6:maxExtensionPeriod>
+                <domain-ext-2.6:registrantCountry>BE</domain-ext-2.6:registrantCountry>
+            </domain-ext-2.6:infData>
+            <authInfo:infData>
+                <authInfo:validUntil>2023-04-09T10:40:57.565Z</authInfo:validUntil>
+            </authInfo:infData>
+        </extension>
+        <trID>
+            <clTRID>domain-info02</clTRID>
+            <svTRID>e0449b87c-ddad-4016-afb0-63e337489341</svTRID>
+        </trID>
+    </response>
+</epp>

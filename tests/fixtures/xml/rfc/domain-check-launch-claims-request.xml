@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: RFC 8334 (Launch Phase Mapping for EPP), §3.1.1, claims check command example; the "C:"/"S:" prefixes are removed. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+ <command>
+  <check>
+   <domain:check
+    xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+     <domain:name>domain1.example</domain:name>
+     <domain:name>domain2.example</domain:name>
+     <domain:name>domain3.example</domain:name>
+   </domain:check>
+  </check>
+  <extension>
+   <launch:check
+    xmlns:launch="urn:ietf:params:xml:ns:launch-1.0"
+    type="claims">
+     <launch:phase>claims</launch:phase>
+   </launch:check>
+  </extension>
+  <clTRID>ABC-12345</clTRID>
+ </command>
+</epp>

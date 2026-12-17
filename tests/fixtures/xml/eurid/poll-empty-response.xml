@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), poll05-req-resp.xml. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <response>
+        <result code="1300">
+            <msg>Command completed successfully; no messages</msg>
+        </result>
+        <trID>
+            <clTRID>poll05-req</clTRID>
+            <svTRID>ece6fc0d2-28ac-4779-96e9-4d3f04054985</svTRID>
+        </trID>
+    </response>
+</epp>

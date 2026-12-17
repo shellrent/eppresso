@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 13, page 25. The example does not declare the contact namespace: xmlns:contact is added. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <command>
+        <info>
+            <contact:info xmlns:contact="urn:ietf:params:xml:ns:contact-1.0">
+                <contact:id>IT.COM-BILLING132</contact:id>
+            </contact:info>
+        </info>
+        <clTRID>IT.COM-contact-info-1656512737831</clTRID>
+    </command>
+</epp>

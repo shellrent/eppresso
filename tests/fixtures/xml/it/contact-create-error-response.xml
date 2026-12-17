@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 3.1.1.4, example 2, pages 23-24.
+     The namespace of extepp:namespace is wrapped on two lines in the PDF; it is joined here. -->
+<epp xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="2004">
+      <msg lang="en">Parameter value range error</msg>
+      <value>
+        <extepp:wrongValue>
+          <extepp:element>regCode</extepp:element>
+          <extepp:namespace>http://www.nic.it/ITNIC-EPP/extcon-1.0</extepp:namespace>
+          <extepp:value>LFFMRA64M22H999P</extepp:value>
+        </extepp:wrongValue>
+      </value>
+      <extValue>
+        <value>
+          <extepp:reasonCode>8027</extepp:reasonCode>
+        </value>
+        <reason lang="en">Registrant: invalid reg code</reason>
+      </extValue>
+    </result>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>72a0a5ea-92a2-4086-ad58-222fa653bc55</svTRID>
+    </trID>
+  </response>
+</epp>

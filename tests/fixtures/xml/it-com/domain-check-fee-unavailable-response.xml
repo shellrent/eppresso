@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 5, page 12, "Response example if a domain is not available". -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <response>
+        <result code="1000">
+            <msg>Command completed successfully</msg>
+        </result>
+        <resData>
+            <domain:chkData xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+                <domain:cd>
+                    <domain:name avail="0">test-epp3.it.com</domain:name>
+                    <domain:reason>In use</domain:reason>
+                </domain:cd>
+            </domain:chkData>
+        </resData>
+        <extension>
+            <fee:chkData xmlns:fee="urn:ietf:params:xml:ns:epp:fee-1.0">
+                <fee:currency>USD</fee:currency>
+                <fee:cd avail="0">
+                    <fee:objID>test-epp3.it.com</fee:objID>
+                    <fee:reason>In use</fee:reason>
+                </fee:cd>
+            </fee:chkData>
+        </extension>
+        <trID>
+            <clTRID>TEST-domain-check-1656507674719</clTRID>
+            <svTRID/>
+        </trID>
+    </response>
+</epp>

@@ -1,0 +1,20 @@
+<?php
+
+namespace GuzzleHttp;
+
+final class Middleware
+{
+    /**
+     * Guzzle only appends entries to the container, so its type is preserved.
+     *
+     * @template TContainer of array<mixed>|\ArrayAccess<int, array<mixed>>
+     *
+     * @param TContainer $container
+     * @param-out TContainer $container
+     *
+     * @return callable(callable): callable
+     */
+    public static function history(&$container): callable
+    {
+    }
+}

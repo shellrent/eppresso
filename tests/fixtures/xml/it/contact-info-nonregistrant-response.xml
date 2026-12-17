@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Hand-written: Guidelines v4.0 removed admin and tech contacts, so they have no example of a contact without extcon:registrant. Kept for contacts created before v4.0 (see #11). -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1000">
+      <msg>Command completed successfully</msg>
+    </result>
+    <resData>
+      <contact:infData xmlns:contact="urn:ietf:params:xml:ns:contact-1.0">
+        <contact:id>ITC-ADM-001</contact:id>
+        <contact:roid>ITNIC-25</contact:roid>
+        <contact:status s="ok"/>
+        <contact:postalInfo type="loc">
+          <contact:name>Luca Bianchi</contact:name>
+          <contact:addr>
+            <contact:street>Via Milano 5</contact:street>
+            <contact:city>Milano</contact:city>
+            <contact:sp>MI</contact:sp>
+            <contact:pc>20100</contact:pc>
+            <contact:cc>IT</contact:cc>
+          </contact:addr>
+        </contact:postalInfo>
+        <contact:voice>+39.0212345678</contact:voice>
+        <contact:email>luca.bianchi@esempio.it</contact:email>
+        <contact:clID>REG-EXAMPLE</contact:clID>
+        <contact:crID>REG-EXAMPLE</contact:crID>
+        <contact:crDate>2024-01-10T09:00:00.000+01:00</contact:crDate>
+        <contact:authInfo>
+          <contact:pw>secret456</contact:pw>
+        </contact:authInfo>
+      </contact:infData>
+    </resData>
+    <extension>
+      <extcon:infData xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0">
+        <extcon:consentForPublishing>false</extcon:consentForPublishing>
+      </extcon:infData>
+    </extension>
+    <trID>
+      <clTRID>it-contact-info-adm-001</clTRID>
+      <svTRID>srv-it-info-002</svTRID>
+    </trID>
+  </response>
+</epp>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), poll02-ack-cmd.xml. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0" xmlns:poll="http://www.eurid.eu/xml/epp/poll-1.2">
+    <command>
+        <poll msgID="915cef35-cd28-4ae2-a5a0-796cc0bf131f" op="ack"/>
+        <clTRID>poll02-ack</clTRID>
+    </command>
+</epp>

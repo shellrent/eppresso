@@ -1,0 +1,16 @@
+name: Feature request
+description: A command, extension or registry rule that eppresso does not support yet.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you need
+      description: The use case and the registry involved.
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Specification
+      description: The RFC or the registry document, with version and section.

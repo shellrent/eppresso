@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-written: the EURid Registration Guidelines Part 2 (June 2026) describe contact:info replies in tables (section 5.3.3) without a full XML example. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1000"><msg>Command completed successfully</msg></result>
+    <resData>
+      <contact:infData xmlns:contact="urn:ietf:params:xml:ns:contact-1.0">
+        <contact:id>c9876543</contact:id>
+        <contact:roid>C9876543-EURID</contact:roid>
+        <contact:status s="ok"/>
+        <contact:postalInfo type="loc">
+          <contact:name>Pieter Janssen</contact:name>
+          <contact:org>Tech Corp NV</contact:org>
+          <contact:addr>
+            <contact:street>Antwerpsesteenweg 10</contact:street>
+            <contact:city>Gent</contact:city>
+            <contact:pc>9000</contact:pc>
+            <contact:cc>BE</contact:cc>
+          </contact:addr>
+        </contact:postalInfo>
+        <contact:voice>+32.92345678</contact:voice>
+        <contact:email>pieter@techcorp.eu</contact:email>
+        <contact:clID>REG-001</contact:clID>
+        <contact:crID>REG-001</contact:crID>
+        <contact:crDate>2024-01-20T08:00:00.000Z</contact:crDate>
+      </contact:infData>
+    </resData>
+    <extension>
+      <contact-ext:infData xmlns:contact-ext="http://www.eurid.eu/xml/epp/contact-ext-1.4">
+        <contact-ext:type>tech</contact-ext:type>
+        <contact-ext:vat>BE0999999999</contact-ext:vat>
+        <contact-ext:lang>fr</contact-ext:lang>
+        <contact-ext:naturalPerson>false</contact-ext:naturalPerson>
+      </contact-ext:infData>
+    </extension>
+    <trID><clTRID>eu-contact-info-002</clTRID><svTRID>srv-eu-ci-002</svTRID></trID>
+  </response>
+</epp>

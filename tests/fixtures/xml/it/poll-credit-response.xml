@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-written: credit message built from the extepp:creditMsgData type of extepp-2.0.xsd and
+     the message text of section 6.7.4 of the Linee Guida Tecniche Sincrone v4.0 (2026-11-23). -->
+<epp xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1301">
+      <msg lang="en">Command completed successfully; ack to dequeue</msg>
+    </result>
+    <msgQ id="401801" count="2">
+      <qDate>2026-11-30T09:00:00+01:00</qDate>
+      <msg lang="en">The Registrar is in low credit</msg>
+    </msgQ>
+    <extension>
+      <extepp:creditMsgData>
+        <extepp:credit>95.50</extepp:credit>
+        <extepp:untilDate>2026-12-15T23:59:59+01:00</extepp:untilDate>
+        <extepp:creditNeeded>300.00</extepp:creditNeeded>
+      </extepp:creditMsgData>
+    </extension>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>3d6e0a52-91c4-4b7e-a0f3-6c2d8e4b1a71</svTRID>
+    </trID>
+  </response>
+</epp>

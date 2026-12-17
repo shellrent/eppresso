@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-written: the EURid Registration Guidelines Part 2 (June 2026) describe contact:info replies in tables (section 5.3.3) without a full XML example; the element order follows contact-ext-1.4.xsd. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1000"><msg>Command completed successfully</msg></result>
+    <resData>
+      <contact:infData xmlns:contact="urn:ietf:params:xml:ns:contact-1.0">
+        <contact:id>c4382948</contact:id>
+        <contact:roid>C4382948-EURID</contact:roid>
+        <contact:status s="ok"/>
+        <contact:postalInfo type="loc">
+          <contact:name>Jan De Smet</contact:name>
+          <contact:org>ACME bvba</contact:org>
+          <contact:addr>
+            <contact:street>Rue de la Loi 1</contact:street>
+            <contact:city>Brussel</contact:city>
+            <contact:pc>1000</contact:pc>
+            <contact:cc>BE</contact:cc>
+          </contact:addr>
+        </contact:postalInfo>
+        <contact:voice>+32.22345678</contact:voice>
+        <contact:email>jan@example.eu</contact:email>
+        <contact:clID>REG-001</contact:clID>
+        <contact:crID>REG-001</contact:crID>
+        <contact:crDate>2024-01-15T10:30:00.000Z</contact:crDate>
+      </contact:infData>
+    </resData>
+    <extension>
+      <contact-ext:infData xmlns:contact-ext="http://www.eurid.eu/xml/epp/contact-ext-1.4">
+        <contact-ext:type>registrant</contact-ext:type>
+        <contact-ext:lang>nl</contact-ext:lang>
+        <contact-ext:whoisEmail>whois@example.eu</contact-ext:whoisEmail>
+        <contact-ext:naturalPerson>true</contact-ext:naturalPerson>
+        <contact-ext:countryOfCitizenship>BE</contact-ext:countryOfCitizenship>
+        <contact-ext:hasReservedDomain>false</contact-ext:hasReservedDomain>
+        <contact-ext:hasDomainOnHold>false</contact-ext:hasDomainOnHold>
+        <contact-ext:hasDomainRegistryLock>true</contact-ext:hasDomainRegistryLock>
+        <contact-ext:hasDomainRegistrarLock>false</contact-ext:hasDomainRegistrarLock>
+      </contact-ext:infData>
+    </extension>
+    <trID><clTRID>eu-contact-info-001</clTRID><svTRID>srv-eu-ci-001</svTRID></trID>
+  </response>
+</epp>

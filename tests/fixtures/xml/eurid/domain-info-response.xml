@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-written: the EURid Registration Guidelines Part 2 (June 2026) describe domain:info replies in tables (section 6.4.3) without a full XML example; the element order follows domain-ext-2.6.xsd. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1000"><msg>Command completed successfully</msg></result>
+    <resData>
+      <domain:infData xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+        <domain:name>example.eu</domain:name>
+        <domain:roid>D12345678-EURID</domain:roid>
+        <domain:status s="ok"/>
+        <domain:registrant>c4382948</domain:registrant>
+        <domain:contact type="billing">c1111111</domain:contact>
+        <domain:contact type="tech">c9876543</domain:contact>
+        <domain:ns>
+          <domain:hostAttr>
+            <domain:hostName>ns1.example.eu</domain:hostName>
+          </domain:hostAttr>
+          <domain:hostAttr>
+            <domain:hostName>ns2.example.eu</domain:hostName>
+          </domain:hostAttr>
+        </domain:ns>
+        <domain:clID>REG-001</domain:clID>
+        <domain:crDate>2024-01-15T10:30:00.000Z</domain:crDate>
+        <domain:exDate>2025-01-15T10:30:00.000Z</domain:exDate>
+        <domain:authInfo><domain:pw/></domain:authInfo>
+      </domain:infData>
+    </resData>
+    <extension>
+      <domain-ext:infData xmlns:domain-ext="http://www.eurid.eu/xml/epp/domain-ext-2.6">
+        <domain-ext:onHold>false</domain-ext:onHold>
+        <domain-ext:reserved>false</domain-ext:reserved>
+        <domain-ext:quarantined>false</domain-ext:quarantined>
+        <domain-ext:suspended>false</domain-ext:suspended>
+        <domain-ext:seized>false</domain-ext:seized>
+        <domain-ext:contact type="onsite">c2222222</domain-ext:contact>
+        <domain-ext:nsgroup>my-nsgroup</domain-ext:nsgroup>
+        <domain-ext:keygroup>my-keygroup</domain-ext:keygroup>
+        <domain-ext:delayed>false</domain-ext:delayed>
+        <domain-ext:maxExtensionPeriod>9</domain-ext:maxExtensionPeriod>
+        <domain-ext:registrantCountry>BE</domain-ext:registrantCountry>
+        <domain-ext:registrarReference>order/2024-0115_a</domain-ext:registrarReference>
+      </domain-ext:infData>
+    </extension>
+    <trID><clTRID>eu-domain-info-001</clTRID><svTRID>srv-eu-di-001</svTRID></trID>
+  </response>
+</epp>

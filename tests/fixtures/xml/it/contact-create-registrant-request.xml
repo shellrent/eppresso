@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 3.1.1.3, example 1, pages 21-22. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="urn:ietf:params:xml:ns:epp-1.0 epp-1.0.xsd">
+  <command>
+    <create>
+      <contact:create
+          xmlns:contact="urn:ietf:params:xml:ns:contact-1.0"
+          xsi:schemaLocation="urn:ietf:params:xml:ns:contact-1.0 contact-1.0.xsd">
+        <contact:id>mr0001</contact:id>
+        <contact:postalInfo type="loc">
+          <contact:name>Mario Rossi</contact:name>
+          <contact:org>Mario Rossi</contact:org>
+          <contact:addr>
+            <contact:street>Via Moruzzi 1</contact:street>
+            <contact:city>Pisa</contact:city>
+            <contact:sp>PI</contact:sp>
+            <contact:pc>56124</contact:pc>
+            <contact:cc>IT</contact:cc>
+          </contact:addr>
+        </contact:postalInfo>
+        <contact:voice x="2111">+39.050315</contact:voice>
+        <contact:email>mario.rossi@esempio.it</contact:email>
+        <contact:authInfo>
+          <contact:pw></contact:pw>
+        </contact:authInfo>
+      </contact:create>
+    </create>
+    <extension>
+      <extcon:create
+          xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0"
+          xsi:schemaLocation="http://www.nic.it/ITNIC-EPP/extcon-1.0 extcon-1.0.xsd">
+        <extcon:consentForPublishing>true</extcon:consentForPublishing>
+        <extcon:registrant>
+          <extcon:nationalityCode>IT</extcon:nationalityCode>
+          <extcon:entityType>1</extcon:entityType>
+          <extcon:regCode>RSSMRA64C14G702Q</extcon:regCode>
+        </extcon:registrant>
+      </extcon:create>
+    </extension>
+    <clTRID>ABC-12345</clTRID>
+  </command>
+</epp>

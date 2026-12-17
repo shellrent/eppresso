@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 4.2.2.2, page 176. -->
+<epp xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1000">
+      <msg lang="en">Command completed successfully</msg>
+    </result>
+    <resData>
+      <domain:infData>
+        <domain:name>esempio.it</domain:name>
+        <domain:roid>ITNIC-40</domain:roid>
+        <domain:status s="inactive" lang="en"/>
+        <domain:registrant>MM001</domain:registrant>
+        <domain:clID>DEMO-REGISTRAR</domain:clID>
+        <domain:crID>DEMO-REGISTRAR</domain:crID>
+        <domain:crDate>2013-07-04T13:03:15+02:00</domain:crDate>
+        <domain:upID>DEMO-REGISTRAR</domain:upID>
+        <domain:upDate>2013-07-07T14:00:10+02:00</domain:upDate>
+        <domain:exDate>2014-07-04T23:59:59+02:00</domain:exDate>
+        <domain:authInfo>
+          <domain:pw>22fooBAR</domain:pw>
+        </domain:authInfo>
+      </domain:infData>
+    </resData>
+    <extension>
+      <extdom:infData>
+        <extdom:ownStatus lang="en" s="dnsHold"/>
+      </extdom:infData>
+      <extdom:infNsToValidateData>
+        <extdom:nsToValidate>
+          <domain:hostAttr>
+            <domain:hostName>ns1.esempio.it</domain:hostName>
+          </domain:hostAttr>
+          <domain:hostAttr>
+            <domain:hostName>ns2.esempio.it</domain:hostName>
+          </domain:hostAttr>
+          <domain:hostAttr>
+            <domain:hostName>dns.dominio.net</domain:hostName>
+          </domain:hostAttr>
+          <domain:hostAttr>
+            <domain:hostName>dns.dominio.com</domain:hostName>
+          </domain:hostAttr>
+        </extdom:nsToValidate>
+      </extdom:infNsToValidateData>
+    </extension>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>38ac1a72-c80b-4b0d-8ba1-654770a1e23c</svTRID>
+    </trID>
+  </response>
+</epp>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), nsgroup-create01-resp.xml. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <response>
+        <result code="1000">
+            <msg>Command completed successfully</msg>
+        </result>
+        <trID>
+            <clTRID>nsgroup-create01</clTRID>
+            <svTRID>e359bab51-59ac-4809-83b5-270cbdda8856</svTRID>
+        </trID>
+    </response>
+</epp>

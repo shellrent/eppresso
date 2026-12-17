@@ -1,0 +1,82 @@
+{
+    "name": "shellrent/eppresso",
+    "description": "A modern PHP 8.3+ EPP client library for domain registries: RFC EPP over HTTPS and TCP/TLS, Registro.it, EURid, .it.com and ICANN gTLDs",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "epp",
+        "epp-client",
+        "rfc5730",
+        "rfc5734",
+        "domain",
+        "registry",
+        "registrar",
+        "registro.it",
+        "eurid",
+        "it.com",
+        "dnssec",
+        "php"
+    ],
+    "homepage": "https://eppresso.shellrent.dev",
+    "authors": [
+        {
+            "name": "Tobia Zanarella",
+            "email": "tobia.zanarella@shellrent.com",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/shellrent/eppresso/issues",
+        "source": "https://github.com/shellrent/eppresso",
+        "docs": "https://eppresso.shellrent.dev",
+        "security": "https://github.com/shellrent/eppresso/security/policy"
+    },
+    "require": {
+        "php": "^8.3",
+        "ext-dom": "*",
+        "ext-libxml": "*",
+        "ext-openssl": "*",
+        "guzzlehttp/guzzle": "^7.1",
+        "psr/log": "^3.0"
+    },
+    "require-dev": {
+        "monolog/monolog": "^3",
+        "phpstan/phpstan": "^2",
+        "phpunit/phpunit": "^11",
+        "squizlabs/php_codesniffer": "^3"
+    },
+    "autoload": {
+        "psr-4": {
+            "Eppresso\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Eppresso\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test-known-issues": "phpunit --group known-issue",
+        "test-coverage": "phpunit --coverage-html coverage/",
+        "analyse": "php -d memory_limit=512M vendor/bin/phpstan analyse --level=9 src/ tests/",
+        "cs-check": "phpcs --standard=PSR12 src/ tests/ tools/",
+        "docs-check": [
+            "php tools/extract-doc-snippets.php build/doc-snippets",
+            "php -d memory_limit=512M vendor/bin/phpstan analyse -c phpstan-docs.neon --no-progress"
+        ],
+        "cs-fix": "phpcbf --standard=PSR12 src/ tests/ tools/",
+        "qa": [
+            "@cs-check",
+            "@analyse",
+            "@test",
+            "@docs-check"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

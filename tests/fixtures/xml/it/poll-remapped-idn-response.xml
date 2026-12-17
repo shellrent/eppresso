@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 4.3.2, example 12, pages 204-205.
+     Lines broken by the PDF layout have been joined. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0">
+  <response>
+    <result code="1301">
+      <msg lang="en">Command completed successfully; ack to dequeue</msg>
+    </result>
+    <msgQ id="32969079" count="54">
+      <qDate>2012-03-27T14:07:04.000+01:00</qDate>
+      <msg lang="en">Requested IDN domain contains remapped chars</msg>
+    </msgQ>
+    <extension>
+      <extdom:remappedIdnData>
+        <extdom:idnRequested>ἀιἀιἀιἀι.it</extdom:idnRequested>
+        <extdom:idnCreated>ᾀᾀᾀᾀ.it</extdom:idnCreated>
+      </extdom:remappedIdnData>
+    </extension>
+    <trID>
+      <svTRID>25a61bec-0c95-4c8c-b389-6c10fz00ub74</svTRID>
+    </trID>
+  </response>
+</epp>

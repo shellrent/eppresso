@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 24, page 50. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <response>
+        <result code="1301">
+            <msg>Command completed successfully; ack to dequeue</msg>
+        </result>
+        <msgQ count="1" id="1">
+            <qDate>2022-11-14T08:33:12.119774Z</qDate>
+            <msg>Transfer requested.</msg>
+        </msgQ>
+        <resData>
+            <domain:trnData xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+                <domain:name>test-transfer1.it.com</domain:name>
+                <domain:trStatus>pending</domain:trStatus>
+                <domain:reID>epp-test@it.com</domain:reID>
+                <domain:reDate>2022-11-14T08:33:12.114618Z</domain:reDate>
+                <domain:exDate>2023-11-14T08:33:12.114619Z</domain:exDate>
+            </domain:trnData>
+        </resData>
+        <trID>
+            <clTRID>637250b05f32b</clTRID>
+            <svTRID/>
+        </trID>
+    </response>
+</epp>

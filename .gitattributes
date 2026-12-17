@@ -1,0 +1,26 @@
+# Store every text file with LF line endings; Git detects binary files.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.pdf binary
+
+# Not distributed with the Composer package.
+/.github export-ignore
+/.vitepress export-ignore
+/docs export-ignore
+/site export-ignore
+/tests export-ignore
+/tools export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/.nvmrc export-ignore
+/.phpcs.xml export-ignore
+/AGENTS.md export-ignore
+/CONTRIBUTING.md export-ignore
+/package.json export-ignore
+/package-lock.json export-ignore
+/phpstan.neon export-ignore
+/phpstan-docs.neon export-ignore
+/phpunit.xml export-ignore
+/src/AGENTS.md export-ignore

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 5, page 10. The example does not declare the domain namespace: xmlns:domain is added to domain:check. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <command>
+        <check>
+            <domain:check xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+                <domain:name>test-epp3.it.com</domain:name>
+            </domain:check>
+        </check>
+        <extension>
+            <fee:check xmlns:fee="urn:ietf:params:xml:ns:epp:fee-1.0">
+                <fee:command name="create">
+                    <fee:period unit="y">1</fee:period>
+                </fee:command>
+            </fee:check>
+        </extension>
+        <clTRID>TEST-domain-check-1656507674719</clTRID>
+    </command>
+</epp>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 4.1.2.2, page 166. The upDate of the original example (2013-02-29) is not a valid date and has been changed to 2013-02-28. -->
+<epp xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1000">
+      <msg lang="en">Command completed successfully</msg>
+    </result>
+    <resData>
+      <contact:infData>
+        <contact:id>MR0001</contact:id>
+        <contact:roid>ITNIC-24</contact:roid>
+        <contact:status s="ok" lang="en"/>
+        <contact:status s="linked" lang="en"/>
+        <contact:postalInfo type="loc">
+          <contact:name>Mario Rossi</contact:name>
+          <contact:org>NIC-IT Inc.</contact:org>
+          <contact:addr>
+            <contact:street>via Moruzzi,1</contact:street>
+            <contact:city>Pisa</contact:city>
+            <contact:sp>PI</contact:sp>
+            <contact:pc>56124</contact:pc>
+            <contact:cc>IT</contact:cc>
+          </contact:addr>
+        </contact:postalInfo>
+        <contact:voice x="2111">+39.050315</contact:voice>
+        <contact:email>mario.rossi@esempio.it</contact:email>
+        <contact:clID>DEMO-REGISTRAR</contact:clID>
+        <contact:crID>DEMO-REGISTRAR</contact:crID>
+        <contact:crDate>2013-02-27T11:28:32+01:00</contact:crDate>
+        <contact:upID>DEMO-REGISTRAR</contact:upID>
+        <contact:upDate>2013-02-28T12:28:22+01:00</contact:upDate>
+      </contact:infData>
+    </resData>
+    <extension>
+      <extcon:infData>
+        <extcon:consentForPublishing>true</extcon:consentForPublishing>
+        <extcon:registrant>
+          <extcon:nationalityCode>IT</extcon:nationalityCode>
+          <extcon:entityType>1</extcon:entityType>
+          <extcon:regCode>RSSMRA64C14G702Q</extcon:regCode>
+        </extcon:registrant>
+      </extcon:infData>
+    </extension>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>fccc34cc-b26d-4fa8-be0d-af08eb33c549</svTRID>
+    </trID>
+  </response>
+</epp>

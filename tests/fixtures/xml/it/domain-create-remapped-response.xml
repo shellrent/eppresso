@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 3.1.2.4, example 2, pages 31-32. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0"
+     xmlns:domain="urn:ietf:params:xml:ns:domain-1.0"
+     xmlns:contact="urn:ietf:params:xml:ns:contact-1.0"
+     xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0"
+     xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0"
+     xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0"
+     xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0">
+  <response>
+    <result code="1000">
+      <msg lang="en">Command completed successfully</msg>
+    </result>
+    <msgQ id="296945" count="21">
+      <qDate>2014-05-14T10:00:47.000+02:00</qDate>
+      <msg lang="en">dnsHold is started</msg>
+    </msgQ>
+    <resData>
+      <domain:creData>
+        <domain:name>ᾀᾀᾀᾀ.it</domain:name>
+        <domain:crDate>2014-05-15T16:13:02.092+02:00</domain:crDate>
+        <domain:exDate>2015-05-15T23:59:59.999+02:00</domain:exDate>
+      </domain:creData>
+    </resData>
+    <extension>
+      <extdom:remappedIdnData>
+        <extdom:idnRequested>ἀιἀιἀιἀι.it</extdom:idnRequested>
+        <extdom:idnCreated>ᾀᾀᾀᾀ.it</extdom:idnCreated>
+      </extdom:remappedIdnData>
+    </extension>
+    <trID>
+      <clTRID>RTRT-00017</clTRID>
+      <svTRID>25a61bec-0c95-4c8c-b842-6c10fb594074</svTRID>
+    </trID>
+  </response>
+</epp>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: RFC 8334 (Launch Phase Mapping for EPP), §3.1.1, claims check response example; the "C:"/"S:" prefixes are removed. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+ <response>
+   <result code="1000">
+    <msg>Command completed successfully</msg>
+   </result>
+   <extension>
+    <launch:chkData
+     xmlns:launch="urn:ietf:params:xml:ns:launch-1.0">
+     <launch:phase>claims</launch:phase>
+     <launch:cd>
+       <launch:name exists="0">domain1.example</launch:name>
+     </launch:cd>
+     <launch:cd>
+       <launch:name exists="1">domain2.example</launch:name>
+       <launch:claimKey validatorID="tmch">
+       2013041500/2/6/9/rJ1NrDO92vDsAzf7EQzgjX4R0000000001
+       </launch:claimKey>
+     </launch:cd>
+     <launch:cd>
+       <launch:name exists="1">domain3.example</launch:name>
+       <launch:claimKey validatorID="tmch">
+       2013041500/2/6/9/rJ1NrDO92vDsAzf7EQzgjX4R0000000001
+       </launch:claimKey>
+       <launch:claimKey validatorID="custom-tmch">
+       20140423200/1/2/3/rJ1Nr2vDsAzasdff7EasdfgjX4R000000002
+       </launch:claimKey>
+     </launch:cd>
+    </launch:chkData>
+   </extension>
+   <trID>
+    <clTRID>ABC-12345</clTRID>
+    <svTRID>54321-XYZ</svTRID>
+   </trID>
+ </response>
+</epp>

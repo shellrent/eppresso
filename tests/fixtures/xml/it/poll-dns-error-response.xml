@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 4.3.2, example 3, pages 192-197.
+     Lines broken by the PDF layout have been joined. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:host="urn:ietf:params:xml:ns:host-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0">
+  <response>
+    <result code="1301">
+      <msg lang="en">Command completed successfully; ack to dequeue</msg>
+    </result>
+    <msgQ id="4" count="36">
+      <qDate>2012-04-04T18:25:14.000+02:00</qDate>
+      <msg lang="en">DNS check ended unsuccessfully</msg>
+    </msgQ>
+    <extension>
+      <extdom:dnsErrorMsgData version="2.0">
+        <extdom:domain>esempio.it</extdom:domain>
+        <extdom:status>FAILED</extdom:status>
+        <extdom:validationId>e7edc45c-7e38-4d98-bf40-96c9f604dec8</extdom:validationId>
+        <extdom:validationDate>2012-04-04T18:20:13.993+02:00</extdom:validationDate>
+        <extdom:nameservers>
+          <extdom:nameserver name="ns1.esempio.it.">
+            <extdom:address type="IPv4">192.12.192.23</extdom:address>
+          </extdom:nameserver>
+          <extdom:nameserver name="ns2.esempio.it.">
+            <extdom:address type="IPv4">192.12.192.24</extdom:address>
+          </extdom:nameserver>
+        </extdom:nameservers>
+        <extdom:tests>
+          <extdom:test status="SUCCEEDED" name="NameserversResolvableTest">
+            <extdom:nameserver status="SUCCEEDED" name="ns1.esempio.it."/>
+            <extdom:nameserver status="SUCCEEDED" name="ns2.esempio.it."/>
+          </extdom:test>
+          <extdom:test status="FAILED" name="NameserversAnswerTest">
+            <extdom:nameserver status="FAILED" name="ns2.esempio.it.">
+              <extdom:detail queryId="2">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+            <extdom:nameserver status="FAILED" name="ns1.esempio.it.">
+              <extdom:detail queryId="1">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+          </extdom:test>
+          <extdom:test status="FAILED" name="NameserverReturnCodeTest">
+            <extdom:nameserver status="FAILED" name="ns2.esempio.it.">
+              <extdom:detail queryId="2">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+            <extdom:nameserver status="FAILED" name="ns1.esempio.it.">
+              <extdom:detail queryId="1">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+          </extdom:test>
+          <extdom:test status="FAILED" name="AATest">
+            <extdom:nameserver status="FAILED" name="ns2.esempio.it.">
+              <extdom:detail queryId="2">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+            <extdom:nameserver status="FAILED" name="ns1.esempio.it.">
+              <extdom:detail queryId="1">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+          </extdom:test>
+          <extdom:test status="FAILED" name="NSCompareTest">
+            <extdom:nameserver status="FAILED" name="ns2.esempio.it.">
+              <extdom:detail queryId="2">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+            <extdom:nameserver status="FAILED" name="ns1.esempio.it.">
+              <extdom:detail queryId="1">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+          </extdom:test>
+          <extdom:test status="FAILED" name="NSCountTest">
+            <extdom:nameserver status="FAILED" name="ns2.esempio.it.">
+              <extdom:detail queryId="2">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+            <extdom:nameserver status="FAILED" name="ns1.esempio.it.">
+              <extdom:detail queryId="1">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+          </extdom:test>
+          <extdom:test status="WARNING" name="CNAMEHostTest"/>
+          <extdom:test status="FAILED" name="IPCompareTest">
+            <extdom:nameserver status="FAILED" name="ns1.esempio.it.">
+              <extdom:detail>Unresolveable ns1.esempio.it.</extdom:detail>
+            </extdom:nameserver>
+            <extdom:nameserver status="FAILED" name="ns2.esempio.it.">
+              <extdom:detail>Unresolveable ns2.esempio.it.</extdom:detail>
+            </extdom:nameserver>
+          </extdom:test>
+          <extdom:test status="FAILED" name="MXCompareTest">
+            <extdom:nameserver status="FAILED" name="ns2.esempio.it.">
+              <extdom:detail queryId="2">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+            <extdom:nameserver status="FAILED" name="ns1.esempio.it.">
+              <extdom:detail queryId="1">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+          </extdom:test>
+          <extdom:test status="WARNING" name="MXRecordIsPresentTest">
+            <extdom:nameserver status="WARNING" name="ns2.esempio.it.">
+              <extdom:detail queryId="2">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+            <extdom:nameserver status="WARNING" name="ns1.esempio.it.">
+              <extdom:detail queryId="1">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+          </extdom:test>
+          <extdom:test status="WARNING" name="SOAMasterCompareTest">
+            <extdom:nameserver status="WARNING" name="ns2.esempio.it.">
+              <extdom:detail queryId="2">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+            <extdom:nameserver status="WARNING" name="ns1.esempio.it.">
+              <extdom:detail queryId="1">Nameserver test skipped for error in query: java.net.SocketTimeoutException</extdom:detail>
+            </extdom:nameserver>
+          </extdom:test>
+          <extdom:test skipped="true" name="IPSoaTest"/>
+        </extdom:tests>
+        <extdom:queries>
+          <extdom:query id="1">
+            <extdom:queryFor>esempio.it.</extdom:queryFor>
+            <extdom:type>ANY</extdom:type>
+            <extdom:destination>ns1.esempio.it./[IPAddress(address=/192.12.192.23, family=1)]</extdom:destination>
+            <extdom:result>java.net.SocketTimeoutException</extdom:result>
+          </extdom:query>
+          <extdom:query id="2">
+            <extdom:queryFor>esempio.it.</extdom:queryFor>
+            <extdom:type>ANY</extdom:type>
+            <extdom:destination>ns2.esempio.it./[IPAddress(address=/192.12.192.24, family=1)]</extdom:destination>
+            <extdom:result>java.net.SocketTimeoutException</extdom:result>
+          </extdom:query>
+          <extdom:query id="3">
+            <extdom:queryFor>ns1.esempio.it.</extdom:queryFor>
+            <extdom:type>ANY</extdom:type>
+            <extdom:destination>ns1.esempio.it./[IPAddress(address=/192.12.192.23, family=1)], ns2.esempio.it./[IPAddress(address=/192.12.192.24, family=1)]</extdom:destination>
+            <extdom:result>java.net.SocketTimeoutException</extdom:result>
+          </extdom:query>
+          <extdom:query id="4">
+            <extdom:queryFor>ns2.esempio.it.</extdom:queryFor>
+            <extdom:type>ANY</extdom:type>
+            <extdom:destination>ns1.esempio.it./[IPAddress(address=/192.12.192.23, family=1)], ns2.esempio.it./[IPAddress(address=/192.12.192.24, family=1)]</extdom:destination>
+            <extdom:result>java.net.SocketTimeoutException</extdom:result>
+          </extdom:query>
+        </extdom:queries>
+      </extdom:dnsErrorMsgData>
+    </extension>
+    <trID>
+      <clTRID>RTRT-00037</clTRID>
+      <svTRID>4f8a0382-95e3-402e-a120-83aee6a41038</svTRID>
+    </trID>
+  </response>
+</epp>

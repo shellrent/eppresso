@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 5.9, example 3, pages 219-221.
+     Lines broken by the PDF layout have been joined. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns:secDNS="urn:ietf:params:xml:ns:secDNS-1.1" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extsecDNS="http://www.nic.it/ITNIC-EPP/extsecDNS-1.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0">
+  <response>
+    <result code="1000">
+      <msg lang="en">Command completed successfully</msg>
+    </result>
+    <resData>
+      <domain:infData>
+        <domain:name>esempio.it</domain:name>
+        <domain:roid>ITNIC-306194</domain:roid>
+        <domain:status s="pendingUpdate" lang="en"/>
+        <domain:registrant>MM001</domain:registrant>
+        <domain:ns>
+          <domain:hostAttr>
+            <domain:hostName>m.dns.it</domain:hostName>
+          </domain:hostAttr>
+          <domain:hostAttr>
+            <domain:hostName>j.dns.it</domain:hostName>
+          </domain:hostAttr>
+        </domain:ns>
+        <domain:clID>DEMO-REG</domain:clID>
+        <domain:crID>DEMO-REG</domain:crID>
+        <domain:crDate>2016-06-29T08:26:44.000+02:00</domain:crDate>
+        <domain:upID>DEMO-REG</domain:upID>
+        <domain:upDate>2016-06-29T08:26:45.000+02:00</domain:upDate>
+        <domain:exDate>2017-06-29T23:59:59.000+02:00</domain:exDate>
+        <domain:authInfo>
+          <domain:pw>22fooBAR</domain:pw>
+        </domain:authInfo>
+      </domain:infData>
+    </resData>
+    <extension>
+      <extdom:infNsToValidateData>
+        <extdom:nsToValidate>
+          <domain:hostAttr>
+            <domain:hostName>n.dns.it</domain:hostName>
+          </domain:hostAttr>
+          <domain:hostAttr>
+            <domain:hostName>k.dns.it</domain:hostName>
+          </domain:hostAttr>
+        </extdom:nsToValidate>
+      </extdom:infNsToValidateData>
+      <secDNS:infData>
+          <secDNS:dsData>
+            <secDNS:keyTag>12345</secDNS:keyTag>
+            <secDNS:alg>3</secDNS:alg>
+            <secDNS:digestType>1</secDNS:digestType>
+            <secDNS:digest>4347d0f8ba661234a8eadc005e2e1d1b646c9682</secDNS:digest>
+          </secDNS:dsData>
+      </secDNS:infData>
+      <extsecDNS:infDsOrKeyToValidateData>
+        <extsecDNS:dsOrKeysToValidate>
+          <secDNS:dsData>
+            <secDNS:keyTag>45063</secDNS:keyTag>
+            <secDNS:alg>3</secDNS:alg>
+            <secDNS:digestType>2</secDNS:digestType>
+            <secDNS:digest>E9B696C3AC8644735BF0A6409BE6D77BBFB4142D667E0EB0D41AD75BCC9D0D43</secDNS:digest>
+          </secDNS:dsData>
+        </extsecDNS:dsOrKeysToValidate>
+      </extsecDNS:infDsOrKeyToValidateData>
+    </extension>
+    <trID>
+      <svTRID>1e53552c-585a-4a48-8c45-4b2068ea057d</svTRID>
+    </trID>
+  </response>
+</epp>

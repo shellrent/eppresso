@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 3.4.5, pages 83-84.
+     Namespace declarations normalized to EPP, domain and extdom. -->
+<epp xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1001">
+      <msg lang="en">Command completed successfully</msg>
+    </result>
+    <resData>
+      <domain:trnData>
+        <domain:name>esempio.it</domain:name>
+        <domain:trStatus>clientCancelled</domain:trStatus>
+        <domain:reID>NEW-REGISTRAR</domain:reID>
+        <domain:reDate>2013-02-25T07:40:00+01:00</domain:reDate>
+        <domain:acID>DEMO-REGISTRAR</domain:acID>
+        <domain:acDate>2013-02-25T15:00:59+01:00</domain:acDate>
+      </domain:trnData>
+    </resData>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>c1a27773-0527-4fc3-8f4f-00a4134d37bb</svTRID>
+    </trID>
+  </response>
+</epp>

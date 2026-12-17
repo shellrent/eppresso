@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 8, page 18. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <response>
+        <result code="1000">
+            <msg>Command completed successfully</msg>
+        </result>
+        <resData>
+            <host:chkData xmlns:host="urn:ietf:params:xml:ns:host-1.0">
+                <host:cd>
+                    <host:name avail="0">ns1.dn.it.com</host:name>
+                    <host:reason>In use</host:reason>
+                </host:cd>
+            </host:chkData>
+        </resData>
+        <trID>
+            <clTRID>IT.COM-host-check-1656505373469</clTRID>
+            <svTRID/>
+        </trID>
+    </response>
+</epp>

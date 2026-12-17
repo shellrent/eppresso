@@ -1,0 +1,6 @@
+# PHPStan configuration for the documentation snippets (composer docs-check).
+parameters:
+    level: 9
+    paths:
+        - build/doc-snippets
+    treatPhpDocTypesAsCertain: false

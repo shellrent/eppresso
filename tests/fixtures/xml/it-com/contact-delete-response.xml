@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 22, page 47. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <response>
+        <result code="1000">
+            <msg>Command completed successfully</msg>
+        </result>
+        <trID>
+            <clTRID>TEST-1724338063</clTRID>
+            <svTRID>DELETE_CONTACT-160-86383a45-01d2-4363-bab0-09bb6514912f</svTRID>
+        </trID>
+    </response>
+</epp>

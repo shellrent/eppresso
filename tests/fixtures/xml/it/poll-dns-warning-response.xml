@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-written: DNS check with warnings on a signed domain. The extdom:dnsWarningMsgData
+     structure follows extdom-2.0.xsd (chgStatusMsgData, then the DnsValidatorResult of section 4.3.2, example 3);
+     extsecDNS:secDnsErrorMsgData follows it as described in section 5.10, with the DS record and the failed test of
+     its first example. Linee Guida Tecniche Sincrone v4.0 (2026-11-23). -->
+<epp xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1301">
+      <msg lang="en">Command completed successfully; ack to dequeue</msg>
+    </result>
+    <msgQ id="401806" count="2">
+      <qDate>2026-11-30T10:00:00+01:00</qDate>
+      <msg lang="en">DNS check ended successfully with warning</msg>
+    </msgQ>
+    <extension>
+      <extdom:dnsWarningMsgData>
+        <extdom:chgStatusMsgData>
+          <extdom:name>esempio.it</extdom:name>
+          <extdom:targetStatus>
+            <domain:status lang="en" s="ok"/>
+          </extdom:targetStatus>
+        </extdom:chgStatusMsgData>
+        <extdom:dnsWarningData version="2.0">
+          <extdom:domain>esempio.it</extdom:domain>
+          <extdom:status>WARNING</extdom:status>
+          <extdom:validationId>4b1e9d27-6a3c-4f80-8d52-e7c0a9b3f164</extdom:validationId>
+          <extdom:validationDate>2026-11-30T09:58:41.512+01:00</extdom:validationDate>
+          <extdom:nameservers>
+            <extdom:nameserver name="ns1.esempio.it.">
+              <extdom:address type="IPv4">192.0.2.1</extdom:address>
+              <extdom:address type="IPv6">2001:db8::1</extdom:address>
+            </extdom:nameserver>
+            <extdom:nameserver name="ns2.esempio.it.">
+              <extdom:address type="IPv4">192.0.2.2</extdom:address>
+            </extdom:nameserver>
+          </extdom:nameservers>
+          <extdom:tests>
+            <extdom:test status="SUCCEEDED" name="NameserversResolvableTest">
+              <extdom:nameserver status="SUCCEEDED" name="ns1.esempio.it."/>
+              <extdom:nameserver status="SUCCEEDED" name="ns2.esempio.it."/>
+            </extdom:test>
+            <extdom:test status="WARNING" name="MXRecordIsPresentTest">
+              <extdom:nameserver status="WARNING" name="ns1.esempio.it.">
+                <extdom:detail queryId="1">No MX record for esempio.it.</extdom:detail>
+              </extdom:nameserver>
+            </extdom:test>
+            <extdom:test skipped="true" name="IPSoaTest"/>
+          </extdom:tests>
+          <extdom:queries>
+            <extdom:query id="1">
+              <extdom:queryFor>esempio.it.</extdom:queryFor>
+              <extdom:type>MX</extdom:type>
+              <extdom:destination>ns1.esempio.it./[IPAddress(address=/192.0.2.1, family=1)]</extdom:destination>
+              <extdom:result>NOERROR</extdom:result>
+            </extdom:query>
+          </extdom:queries>
+        </extdom:dnsWarningData>
+      </extdom:dnsWarningMsgData>
+      <extsecDNS:secDnsErrorMsgData xmlns:extsecDNS="http://www.nic.it/ITNIC-EPP/extsecDNS-1.0" xmlns:secDNS="urn:ietf:params:xml:ns:secDNS-1.1">
+        <extsecDNS:dsOrKeys>
+          <secDNS:dsData>
+            <secDNS:keyTag>33138</secDNS:keyTag>
+            <secDNS:alg>8</secDNS:alg>
+            <secDNS:digestType>2</secDNS:digestType>
+            <secDNS:digest>516DE15A6897FE168F34FBE7E084B852D78321A89542A28C4DE19A6C696C0C97</secDNS:digest>
+          </secDNS:dsData>
+        </extsecDNS:dsOrKeys>
+        <extsecDNS:tests>
+          <extsecDNS:test name="DSRecordValidationTest" status="FAILED">
+            <extsecDNS:nameserver name="ns1.pubtest.nic.it." status="FAILED">
+              <extsecDNS:detail status="FAILED" queryId="11">Algorithm mismatch for Key-id &apos;33138&apos;: KSK algorithm &apos;10&apos; doesn&apos;t match with DS algorithm &apos;8&apos;</extsecDNS:detail>
+            </extsecDNS:nameserver>
+          </extsecDNS:test>
+        </extsecDNS:tests>
+        <extsecDNS:queries/>
+      </extsecDNS:secDnsErrorMsgData>
+    </extension>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>9f2a6c48-1e7b-4d35-a0c9-3b8e5d7f1a26</svTRID>
+    </trID>
+  </response>
+</epp>

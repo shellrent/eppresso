@@ -1,0 +1,22 @@
+/.idea
+/vendor/
+/coverage/
+/.phpunit.cache/
+/.phpunit.result.cache
+/composer.lock
+composer.phar
+phpunit.phar
+*.cookie
+*.log
+.DS_Store
+Thumbs.db
+/build/
+/.composer-cache/
+/junit.xml
+/.claude/settings.local.json
+
+# Documentation site (VitePress)
+/node_modules/
+/.vitepress/dist/
+/.vitepress/cache/
+/.cache/

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 10, page 21. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <response>
+        <result code="1000">
+            <msg>Command completed successfully</msg>
+        </result>
+        <resData>
+            <host:creData xmlns:host="urn:ietf:params:xml:ns:host-1.0">
+                <host:name>ns1.example.it.com</host:name>
+                <host:crDate>2026-11-24T10:15:30.123456Z</host:crDate>
+            </host:creData>
+        </resData>
+        <trID>
+            <clTRID>IT.COM-host-create-1764000000003</clTRID>
+            <svTRID/>
+        </trID>
+    </response>
+</epp>

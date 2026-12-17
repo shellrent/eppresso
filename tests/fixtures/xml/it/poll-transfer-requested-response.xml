@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 4.3.2, example 7, pages 200-201.
+     Lines broken by the PDF layout have been joined. -->
+<epp xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1301">
+      <msg lang="en">Command completed successfully; ack to dequeue</msg>
+    </result>
+    <msgQ id="33" count="1">
+      <qDate>2013-07-29T10:19:16+02:00</qDate>
+      <msg lang="en">Domain transfer has been requested: pendingTransfer is started</msg>
+    </msgQ>
+    <resData>
+      <domain:trnData>
+        <domain:name>esempio.it</domain:name>
+        <domain:trStatus>pending</domain:trStatus>
+        <domain:reID>NEW-REGISTRAR</domain:reID>
+        <domain:reDate>2013-07-29T10:19:16+02:00</domain:reDate>
+        <domain:acID>DEMO-REGISTRAR</domain:acID>
+        <domain:acDate>2013-07-29T23:59:59+02:00</domain:acDate>
+      </domain:trnData>
+    </resData>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>f8c470d4-e23e-412d-9073-5f1ec43bf088</svTRID>
+    </trID>
+  </response>
+</epp>

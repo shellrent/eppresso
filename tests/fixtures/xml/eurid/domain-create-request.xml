@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Hand-written: the EURid Registration Guidelines Part 2 (June 2026) describe domain:create in tables (section 6.3.2). -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <command>
+    <create>
+      <domain:create xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+        <domain:name>example.eu</domain:name>
+        <domain:period unit="y">1</domain:period>
+        <domain:ns>
+          <domain:hostAttr>
+            <domain:hostName>ns1.example.eu</domain:hostName>
+            <domain:hostAddr ip="v4">192.0.2.1</domain:hostAddr>
+          </domain:hostAttr>
+          <domain:hostAttr>
+            <domain:hostName>ns.example.net</domain:hostName>
+          </domain:hostAttr>
+        </domain:ns>
+        <domain:registrant>c123</domain:registrant>
+        <domain:contact type="billing">c789</domain:contact>
+        <domain:contact type="tech">c456</domain:contact>
+        <domain:authInfo>
+          <domain:pw/>
+        </domain:authInfo>
+      </domain:create>
+    </create>
+  </command>
+</epp>

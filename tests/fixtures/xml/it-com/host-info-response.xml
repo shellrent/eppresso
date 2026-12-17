@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 9, page 20. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <response>
+        <result code="1000">
+            <msg>Command completed successfully</msg>
+        </result>
+        <resData>
+            <host:infData xmlns:host="urn:ietf:params:xml:ns:host-1.0">
+                <host:name>ns1.example.it.com</host:name>
+                <host:roid>1520</host:roid>
+                <host:status s="linked"/>
+                <host:addr ip="v4">192.0.2.10</host:addr>
+                <host:addr ip="v6">2001:db8::10</host:addr>
+                <host:clID>epp@it.com</host:clID>
+                <host:crID>epp@it.com</host:crID>
+                <host:crDate>2026-06-01T10:15:30.123456Z</host:crDate>
+                <host:upID>epp@it.com</host:upID>
+                <host:upDate>2026-07-01T08:00:00.654321Z</host:upDate>
+            </host:infData>
+        </resData>
+        <trID>
+            <clTRID>IT.COM-host-info-1764000000002</clTRID>
+            <svTRID/>
+        </trID>
+    </response>
+</epp>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 9, page 19. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <command>
+        <info>
+            <host:info xmlns:host="urn:ietf:params:xml:ns:host-1.0">
+                <host:name>ns1.example.it.com</host:name>
+            </host:info>
+        </info>
+        <clTRID>IT.COM-host-info-1764000000002</clTRID>
+    </command>
+</epp>

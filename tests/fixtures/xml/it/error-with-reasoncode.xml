@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 3.2.2, page 61. -->
+<epp xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="2304">
+      <msg lang="en">Object status prohibits operation</msg>
+      <extValue>
+        <value>
+          <extepp:reasonCode>8008</extepp:reasonCode>
+        </value>
+        <reason lang="en">Contact has status clientUpdateProhibited</reason>
+      </extValue>
+    </result>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>a01bcd54-2142-42be-b446-9114add5d966</svTRID>
+    </trID>
+  </response>
+</epp>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: RFC 9154 (Secure Authorization Information for Transfer), §5.2, update example that unsets the authorization information with domain:null; the "C:"/"S:" prefixes are removed. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <command>
+    <update>
+      <domain:update
+        xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+        <domain:name>example.com</domain:name>
+        <domain:add>
+          <domain:status s="clientTransferProhibited"/>
+        </domain:add>
+        <domain:chg>
+          <domain:authInfo>
+            <domain:null/>
+          </domain:authInfo>
+        </domain:chg>
+      </domain:update>
+    </update>
+    <clTRID>ABC-12345-XYZ</clTRID>
+  </command>
+</epp>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), contact-update03-cmd.xml. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <command>
+        <update>
+            <contact:update xmlns:contact="urn:ietf:params:xml:ns:contact-1.0">
+                <contact:id>c2190</contact:id>
+                <contact:chg>
+                    <contact:postalInfo type="loc">
+                        <contact:name>updated contact name</contact:name>
+                        <contact:org/>
+                        <contact:addr>
+                            <contact:street>updated street</contact:street>
+                            <contact:street>updated street 2</contact:street>
+                            <contact:street>updated street 3</contact:street>
+                            <contact:city>updated city</contact:city>
+                            <contact:sp>province</contact:sp>
+                            <contact:pc>1234</contact:pc>
+                            <contact:cc>BE</contact:cc>
+                        </contact:addr>
+                    </contact:postalInfo>
+                    <contact:voice>+32.1234</contact:voice>
+                    <contact:fax>+32.1234</contact:fax>
+                    <contact:email>c100016@example.com</contact:email>
+                </contact:chg>
+            </contact:update>
+        </update>
+        <extension>
+            <contact-ext:update xmlns:contact-ext="http://www.eurid.eu/xml/epp/contact-ext-1.4">
+                <contact-ext:chg>
+                    <contact-ext:vat>BE3455345645</contact-ext:vat>
+                    <contact-ext:lang>en</contact-ext:lang>
+                    <contact-ext:naturalPerson>true</contact-ext:naturalPerson>
+                    <contact-ext:countryOfCitizenship>BE</contact-ext:countryOfCitizenship>
+                </contact-ext:chg>
+            </contact-ext:update>
+        </extension>
+        <clTRID>contact-update03</clTRID>
+    </command>
+</epp>

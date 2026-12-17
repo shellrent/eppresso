@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 25, page 53. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1001">
+      <msg>Command completed successfully; action pending</msg>
+    </result>
+    <resData>
+      <domain:creData xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+        <domain:name>brand.it.com</domain:name>
+        <domain:crDate>2026-11-24T10:15:30.123456Z</domain:crDate>
+      </domain:creData>
+    </resData>
+    <extension>
+      <launch:creData xmlns:launch="urn:ietf:params:xml:ns:launch-1.0">
+        <launch:phase>sunrise</launch:phase>
+        <launch:applicationID>3f1c2a9e-7b4d-4c1e-9a55-2d0b8f6e1a77</launch:applicationID>
+      </launch:creData>
+    </extension>
+    <trID>
+      <clTRID>IT.COM-sunrise-create-1764000000007</clTRID>
+      <svTRID/>
+    </trID>
+  </response>
+</epp>

@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), domain-infoDNSQuality01-cmd.xml. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <command>
+        <info>
+            <dnsQuality:info xmlns:dnsQuality="http://www.eurid.eu/xml/epp/dnsQuality-2.0">
+                <dnsQuality:name>somedomain.eu</dnsQuality:name>
+            </dnsQuality:info>
+        </info>
+        <clTRID>dnsQuality-info01</clTRID>
+    </command>
+</epp>

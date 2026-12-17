@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source: Registro.it, Linee Guida Tecniche Sincrone v4.0 (2026-11-23), section 4.2.2.2, page 174. -->
+<epp xmlns:contact="urn:ietf:params:xml:ns:contact-1.0" xmlns:domain="urn:ietf:params:xml:ns:domain-1.0" xmlns:extepp="http://www.nic.it/ITNIC-EPP/extepp-2.0" xmlns:extdom="http://www.nic.it/ITNIC-EPP/extdom-2.0" xmlns:extcon="http://www.nic.it/ITNIC-EPP/extcon-1.0" xmlns:rgp="urn:ietf:params:xml:ns:rgp-1.0" xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1000">
+      <msg lang="en">Command completed successfully</msg>
+    </result>
+    <resData>
+      <domain:infData>
+        <domain:name>esempio.it</domain:name>
+        <domain:roid>ITNIC-666</domain:roid>
+        <domain:status s="ok" lang="en"/>
+        <domain:registrant>REG001</domain:registrant>
+        <domain:ns>
+          <domain:hostAttr>
+            <domain:hostName>ns1.esempio.it</domain:hostName>
+            <domain:hostAddr ip="v4">192.0.2.1</domain:hostAddr>
+          </domain:hostAttr>
+          <domain:hostAttr>
+            <domain:hostName>ns2.esempio.it</domain:hostName>
+            <domain:hostAddr ip="v4">192.0.2.2</domain:hostAddr>
+          </domain:hostAttr>
+        </domain:ns>
+        <domain:host>ns1.esempio.it</domain:host>
+        <domain:host>ns2.esempio.it</domain:host>
+        <domain:clID>DEMO-REGISTRAR</domain:clID>
+        <domain:crID>DEMO-REGISTRAR</domain:crID>
+        <domain:crDate>2013-02-21T15:18:12+01:00</domain:crDate>
+        <domain:upID>DEMO-REGISTRAR</domain:upID>
+        <domain:upDate>2013-03-12T16:21:08+01:00</domain:upDate>
+        <domain:exDate>2014-02-21T23:59:59+01:00</domain:exDate>
+        <domain:authInfo>
+          <domain:pw>22fooBAR</domain:pw>
+        </domain:authInfo>
+      </domain:infData>
+    </resData>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>fd505964-ddac-4b21-b2b6-54423be597d3</svTRID>
+    </trID>
+  </response>
+</epp>

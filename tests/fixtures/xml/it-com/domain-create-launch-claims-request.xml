@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: it.com Domains, EPP Manual v1.9 (2026-11-24), section 25, "Registration in the Claims phase", pages 54-55. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <command>
+        <create>
+            <domain:create xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+                <domain:name>brand.it.com</domain:name>
+                <domain:period unit="y">1</domain:period>
+                <domain:registrant>IT.COM-REGISTRANT132</domain:registrant>
+                <domain:authInfo>
+                    <domain:pw>XXXXXXXXX</domain:pw>
+                </domain:authInfo>
+            </domain:create>
+        </create>
+        <extension>
+            <launch:create xmlns:launch="urn:ietf:params:xml:ns:launch-1.0">
+                <launch:phase>claims</launch:phase>
+                <launch:notice>
+                    <launch:noticeID validatorID="tmch">370d0b7c9223372036854775807</launch:noticeID>
+                    <launch:notAfter>2026-11-26T09:00:00Z</launch:notAfter>
+                    <launch:acceptedDate>2026-11-24T09:00:00Z</launch:acceptedDate>
+                </launch:notice>
+            </launch:create>
+        </extension>
+        <clTRID>IT.COM-claims-create-1764000000008</clTRID>
+    </command>
+</epp>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Source: EURid, EPP examples of the Registrar Extranet (Registration Guidelines Part 2, June 2026, Annex D), keygroup-update01-cmd.xml. -->
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+    <command>
+        <update xmlns:keygroup="http://www.eurid.eu/xml/epp/keygroup-1.1">
+            <keygroup:update>
+                <keygroup:name>keygroup-1350898304275</keygroup:name>
+            </keygroup:update>
+        </update>
+        <clTRID>Keygroup update - remove all keys</clTRID>
+    </command>
+</epp>

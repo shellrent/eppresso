@@ -48,7 +48,7 @@ standard RFC EPP plus registry extensions for Registro.it (`.it`, `edu.it`), EUR
 
 - PHP 8.3+
 - `ext-dom`, `ext-libxml`, `ext-openssl`
-- Guzzle 7.1+ (installed by Composer); any PSR-18 HTTP client can be used instead
+- Guzzle 7.19.1+ (installed by Composer); any PSR-18 HTTP client can be used instead
 
 ## Installation
 
